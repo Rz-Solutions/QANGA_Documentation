@@ -58,10 +58,11 @@ Les acteurs de niveau QLevel ne sont pas répliqués : le seul canal est le **`O
   - `CME_<PlayerId>_<code>` : refus.
 - Chaque client ne garde que les messages de son joueur : le tour d'un autre joueur ne change rien chez vous.
 
-Côté serveur, à chaque `CM_Tourner` :
-1. le pion doit être dans la zone `ZoneJoueur`, avec une marge réseau (× 1,3) ; 2 s minimum entre deux tours ;
-2. gratuit d'abord s'il est prêt, sinon le prix est retiré du sac de façon atomique ;
-3. le sachet est donné ; il tombe aux pieds si le sac est plein ; notification de récompense habituelle.
+Côté serveur, l'anti-spam passe avant toute réponse (chaque réponse est un multicast vers tous les clients) : 2 s minimum entre deux `CM_Tourner` du même joueur, refus compris, et 1 s entre deux `CM_Etat`. Puis, à chaque `CM_Tourner` accepté :
+1. le pion doit être dans la zone `ZoneJoueur`, avec une marge réseau (× 1,3) ;
+2. l'id persistant (`ServerAuth.GetPlayerId`) doit être prêt, sinon refus « MACHINE JAMMED » : aucun autre id ne sert de clé au gratuit ;
+3. gratuit d'abord s'il est prêt, sinon le prix est retiré du sac de façon atomique ;
+4. le sachet est donné ; il tombe aux pieds si le sac est plein ; notification de récompense habituelle.
 
 Côté client : la zone joueur est un test « point dans boîte » sur un minuteur de 0,25 s (**jamais d'événement d'overlap**). L'écran, la manivelle, la spirale, la trappe et la chute du sachet ne vivent que sur le client. La vitrine qui tourne et les ampoules qui clignotent ne s'animent que pour un joueur local à moins de 25 m.
 
