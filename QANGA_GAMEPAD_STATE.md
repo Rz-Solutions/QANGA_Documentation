@@ -48,7 +48,7 @@ Config (`Config/DefaultInput.ini`) :
 | Lecture des sticks et gâchettes | `Plugins/InputSystem/Content/InputsComponentBP` | Délégués `Input_GamepadThumbStickL/R`, `Input_GamepadTriggerL/R`. **Aucun abonné trouvé** dans tout le projet hors ce BP. |
 | Type de contrôleur courant | `InputsComponentBP.CurrentControllerType` (enum `E_ControllerType` : Keyboard, Mouse, Gamepad) | Lu par `Lib_InputSystem.GetCurrentControllerType` |
 | Texte de touche selon le contrôleur | `Lib_InputSystem` : `GetCurrentInputForControllerType`, `GetTextForCombo`, `ReduceToShortInputName`, `GetInputKeyText` | Existe. Affiche du **texte** (nom de touche), pas d'icône |
-| Convention « combo 0 = clavier, combo 1 = manette » | `DynamicQuestSystem/.../QuestNotificationUtils.cpp:43` (`ResolveInputComboIndex` via `UCommonInputSubsystem::GetCurrentInputType`) | Utilisée par les notifications de quête |
+| Choix de combo des invites de quête | `DynamicQuestSystem/.../QuestNotificationUtils.cpp:43` (`ResolveInputComboIndex`) | **Index 0/1 en dur : ce n'est PAS une convention.** Corrigé par RzZz le 12/12 : on lit les vraies affectations du joueur pour son périphérique. |
 | Navigation de menus à la croix | `Plugins/WidgetBase` : `W_SuperClassBase` (OnKeyDown, OnFocusReceived, DPad, bouton A, LB/RB), `WidgetMacros`, `Lib_WidgetNavigation` | **73 widgets** référencent `W_SuperClassBase` : réglages (19), lobby V1 et V2 (6), inventaire (5), véhicule (5), création de personnage (3), boutique (2), `W_GameplayMenus`, `W_SystemMenus`, `W_MissionMenu`, groupe, clan, crédits... |
 | Dialogues PNJ | `QuestDialoguePopupWidget.cpp`, `QuestDialogueChoiceWidget.cpp` | A, croix, stick gauche, X pour revenir : **gérés en C++** |
 | Fermer une notification | `QNotificationModule.cpp:26` | Start / Select ferment |
@@ -105,7 +105,7 @@ Légende : OK = présent ; PARTIEL ; NON = rien trouvé ; ? = à confirmer en je
 | Curseur virtuel | NON | Pas de curseur analogique (`AnalogCursor` absent, CommonUI non configuré). Indispensable pour les écrans restés à la souris. |
 | **Saisie de texte** | NON | Chat, mot de passe serveur, message admin, digicode, nom du personnage. `ShowGamepadTextInput` (SteamCore) jamais appelé : c'est la remarque de Valve sur le clavier virtuel. |
 | Dialogues de quête | OK | Gérés en C++. |
-| Notifications | OK (Start / Select ferment) | Les invites de quête choisissent la combo manette (index 1). |
+| Notifications | OK (Start / Select ferment) | Les invites de quête choisissaient la combo à un index en dur (corrigé le 12/12, voir §9). |
 | Émotes | NON | UI_OpenEmoteList sans touche manette. |
 | **Glyphes affichés** | PARTIEL (?) | `W_InputFeedback` appelle `GetInputComboByIndex` (index utilisé inconnu sans ouvrir le graphe). Le texte bascule peut-être, mais il n'existe **aucune icône de bouton manette** dans le projet. Affiches de tutoriel : même widget. |
 | Rebind manette | OK | Boutons et axes réassignables. |
@@ -137,7 +137,7 @@ Chaque lot se termine par un test manette réel avant le suivant. Toute touche p
 
 **Lot 3. Afficher les bons boutons**
 - Jeu d'icônes Xbox / PlayStation / Deck (textures maison, DA du projet), choisi par `CurrentControllerType` puis par type de manette.
-- `W_InputFeedback` et les invites prennent la combo manette quand la manette est active (convention combo 1, comme les quêtes).
+- `W_InputFeedback` et les invites prennent les affectations du joueur pour le périphérique actif (jamais un index de combo en dur).
 - Option : glyphes officiels via Steam Input (`GetGlyphForActionOrigin`), qui couvrent aussi Steam Controller et Deck.
 
 **Lot 4. Véhicules, vaisseau, aéroglisseur, jetpack, construction**
@@ -177,7 +177,7 @@ Chaque lot se termine par un test manette réel avant le suivant. Toute touche p
 4. Icônes de boutons : jeu maison ou glyphes Steam ?
 5. Visée assistée : oui ou non, et en multijoueur (équité clavier/manette) ?
 
-## 6. Steam Deck Verified (2026-12-04)
+## 8. Steam Deck Verified (2026-12-04)
 
 Corrections faites après le test Valve du 03/12 (build 26853134, résultat « Playable »). Compilé, **pas encore joué**.
 
@@ -189,4 +189,17 @@ Corrections faites après le test Valve du 03/12 (build 26853134, résultat « P
 | Performances Deck | `USteamDeckPresetSubsystem` écrit une fois sur Deck, via le `Scalability_Manager` : préréglage Low du jeu, GI et AO coupés, 30 i/s max. `[/Script/WidgetBase.SteamDeckPresetSettings]`, versionné (`PresetVersion`). | `Plugins/WidgetBase/.../SteamDeckPresetSubsystem.cpp` |
 | Lisibilité | Option « Text Size » (Gameplay > Interface), 1.0 à 1.6. Sur Deck : minimum 12 px et taille 1.15 par défaut, appliqués à tous les textes UMG à l'écran (pas aux widgets 3D) et aux pages de réglages natives. **Sur PC, rien ne change tant que le joueur ne touche pas l'option.** | `Plugins/InputSystem/.../InputSystemTextScale.cpp` |
 
-Détection Deck : variable d'environnement `SteamDeck=1` ou APU du Deck (`FPlatformMisc::IsDeviceHandheld`).
+Détection Deck : variable d'environnement `SteamDeck=1` ou APU du Deck (`FPlatformMisc::IsDeviceHandheld`, Windows seulement, donc sous `#if PLATFORM_WINDOWS`).
+
+## 9. Revue RzZz (2026-12-12)
+
+Six défauts relevés et corrigés par RzZz, commit `0f94c2f46`. La copie de Benjamin du 12/12 ne les avait pas encore (fichiers datés du 04/12) : ne pas les refaire, récupérer ce commit.
+
+| Défaut | Correction RzZz | Règle à garder |
+|---|---|---|
+| Défauts manette posés après un délai fixe d'1 s (`InputsComponent.cpp`, `GetRealTimeSeconds() >= 1.0`) : avant la sauvegarde sur un chargement lent, puis écrasés par la migration de la touche du menu de construction | Posés à la fin de la mise en place des inputs | Jamais de délai fixe pour attendre un chargement |
+| Défaut ajouté même si la touche sert déjà à une autre action (RT tirait en principal et en secondaire) | Vérification des conflits, testé en PIE | Jamais toucher aux binds du joueur sans vérifier les conflits |
+| Invites de quête : combo lue à un index en dur | Lecture des vraies affectations du joueur pour son périphérique | Jamais d'index en dur sur les binds du joueur |
+| Text Size en PIE multi-instance : chaque instance rescalait les widgets des autres ; le test serveur dédié ratait l'instance serveur du PIE | Chaque instance ne touche que ses widgets, rien côté serveur | Tester en PIE à plusieurs joueurs avant de livrer |
+| Préréglage Deck marqué appliqué même si une valeur échouait | Valeur ratée retentée au lancement suivant | Une écriture partielle n'est pas « appliquée » |
+| Serveur dédié Linux ne compilait plus (`IsDeviceHandheld`) | `#if PLATFORM_WINDOWS` | Garder les API plateforme, penser à la compil Linux |

@@ -97,6 +97,7 @@ Le C++ trouve ces éléments **par leur nom**. Un renommage ne casse pas la comp
 - l'id persistant du joueur : composant `ServerAuth_C` du PlayerState, fonction `GetPlayerId` (même source que la persistance QModule) ;
 - dans `PUW_ItemActions` : `W_Button_OpenCocoPack`, `W_Button_cancel`, leur dispatcher `OnReleased`, la variable `ItemInstance` ; sur l'instance d'objet, la propriété `ItemDataAsset` ;
 - paramètres d'ampoule de `M_Emissive_Master` : `Facing Intensity (cd/m2)`, `Edge Intensity (cd/m2)`, `NoLumenIntensity (cd/m2)`.
+- tag d'acteur `QL_ExcludeMerge` dans les Class Defaults du BP machine (ajouté le 12/12 à 14:42 par la session Cage du dompteur, sauvegarde `Saved/Claude/Backup_QLTag_20261212/`). Sans lui, l'Optimise de QLevel détruit la machine dans un sous-niveau QLevel et la remplace par des meshes statiques ISM dans le `*_LOptimised` : plus de manivelle, plus d'écran. Après avoir posé ou modifié la machine dans un sous-niveau, relancer l'Optimise.
 
 ## 7. Inscriptions et originaux touchés
 
@@ -131,7 +132,7 @@ Deux bugs trouvés et corrigés pendant ce test (C++ recompilé, éditeur seulem
   - Les IDA sont tenus par `DA_AllRef`.
   - Mais les `IS_` (pointeurs souples) et le catalogue (pointeur souple du réglage C++) sont invisibles au cooker.
   - À faire avant une build : graine EasyCook (`EasyCook.Scan` puis `SaveSeed`), ou `DirectoriesToAlwaysCook` pour `/Game/Items/Noel/Cocos` et `/Game/Items/Noel/CocoMachine` (`.ini`, avec accord).
-- **Pose dans le vrai monde** : la machine n'est posée que dans L_Dev_Claude.
+- **Pose dans le vrai monde** : 2 machines sont posées dans le relais de Noël. Elles étaient devenues des meshes statiques dans `L_Relay_Planetary_Christmas_LOptimised` faute du tag `QL_ExcludeMerge` (voir §6) : l'Optimise de ce niveau doit être relancé, puis la machine testée en jeu à cet endroit.
 - **Traduction** :
   - textes de l'écran en anglais, espace `QCollec` : `Title`, `FreeReady`, `FreeIn`, `FreeEvery`, `Price`, `NotEnough`, `TooFar`, `Turning`, `GotPack`, `GotNamed`, `Failure`, `CurrencyShards` ;
   - le texte « Open » du bouton ;

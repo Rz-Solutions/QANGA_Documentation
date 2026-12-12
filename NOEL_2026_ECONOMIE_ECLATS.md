@@ -170,7 +170,7 @@ Copie de la machine à disques (`BP_Shop_MatterTank`), **les originaux ne sont p
 
 ## 9. La cage du dompteur (construite le 2026-12-12, pas encore testée en jeu)
 
-`BP_Noel26_CageDompteur` (`/Game/Items/Noel/CageDompteur/`), posé dans `L_Dev_Claude` (acteur `QNOEL26_CD_CageDompteur`). Wagon de cirque avec une Sangline Sand Digger en bonnet dans la cage, une grille, une jauge à aiguille et un podium devant. Réservée aux joueurs de **niveau 20 et plus** (`CD_NiveauMin`).
+`BP_Noel26_CageDompteur` (`/Game/Items/Noel/CageDompteur/`), posé dans `L_Dev_Claude` (acteur `QNOEL26_CD_CageDompteur`). Wagon de cirque avec une Sangline Sand Digger en bonnet dans la cage, une grille, une jauge à aiguille et un podium devant. Réservée aux joueurs de **niveau 5 et plus** (`CD_NiveauMin`, passé de 20 à 5 à la demande de Benjamin le 2026-12-12 ; réglable cage par cage, la variable est modifiable sur chaque exemplaire posé).
 
 **Le circuit** (même canal réseau que la punching-ball, `OptimizedStateComponent`) :
 1. Le client détecte seul que son joueur est sur le podium (minuterie 0,25 s, point dans la boîte `ZoneJoueur`). Tant qu'il y reste, le Sand Digger charge toutes les 3 s (`CD_Charge`) : animation `Attack_01`, il avance de 15 cm en pivotant vers le joueur, son `MS_SandDigger_Attaque`.
