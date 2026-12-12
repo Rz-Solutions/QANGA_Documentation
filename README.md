@@ -33,7 +33,6 @@ Documentation d'architecture des plugins first-party de QANGA (UE5.7, plugins C+
 | AtmoScape | [AtmoScape_ARCHITECTURE](AtmoScape_ARCHITECTURE.md) | Diffusion atmosphérique (Scratchapixel) |
 | SpaceScape | [SpaceScape_ARCHITECTURE](SpaceScape_ARCHITECTURE.md) | Ciel étoilé / fond galactique (content-only) |
 | GravityScape | [GravityScape_ARCHITECTURE](GravityScape_ARCHITECTURE.md) | Zones/direction de gravité |
-| RzIndirectInstancingPlugin | [RzIndirectInstancingPlugin_ARCHITECTURE](RzIndirectInstancingPlugin_ARCHITECTURE.md) | Vertex factory d'instanciation indirecte |
 | QSpatialGrid | [QSpatialGrid_ARCHITECTURE](QSpatialGrid_ARCHITECTURE.md) | Grille spatiale hiérarchique planétaire + persistance SQLite |
 | QInstanced | [QInstanced_ARCHITECTURE](QInstanced_ARCHITECTURE.md) | ISM/HISM à création de corps physiques différée et budgétée |
 

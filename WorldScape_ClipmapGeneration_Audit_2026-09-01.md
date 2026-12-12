@@ -135,7 +135,6 @@ Intérêt réel pour WorldScape : aucun en l'état ; la technique ISM + fenêtre
 Planète GPU complète : cube-sphère + quadtree à erreur écran, heightfield dans un `Texture2DArray` écrit par `HeightFieldCS`, un ISM par face avec déplacement en WPO, collision heightfield par tuile, précision LWC manuelle (`Documentation/PlanetScape_ARCHITECTURE.md` §2). C'est la référence d'architecture pour « comment on fait un terrain GPU », mais ce n'est pas une réponse à la question posée : bruit différent (`WorldscapeTerrain.ush` ne porte que `PlanetTerraNoise`), pas de volumes, pas d'API bruit CPU utilisable sur serveur dédié (`SampleSurfaceRadiusCM` lit un cache peuplé par readback GPU, absent sur un serveur headless, §5 de sa doc), pas d'identité `AWorldScapeRoot`/`UWorldScapeMeshComponent`, pas de grille QLevel ni de snap. Migrer QANGA dessus serait un chantier de plusieurs mois.
 
 ### 3.4 Autres
-- `RzIndirectInstancingPlugin` : banc d'essai (vertex factory indirect, Nanite runtime, `RzPlanet` quadtree). Non intégré, aucun consommateur (`Documentation/RzIndirectInstancingPlugin_ARCHITECTURE.md`).
 - `SphereScape` (projet RTSTemplate, 30 août) : anneaux sphériques à LOD écran, expérimentation séparée.
 - Moteur : `UDynamicMeshComponent` (GeometryFramework) est un transport plus lourd, sans gain de génération ; `VirtualHeightfieldMesh` (`Engine/Plugins/Experimental`) rend un heightfield depuis une RVT, pensé pour le Landscape plat, pas pour une sphère procédurale de 1 500 km.
 
