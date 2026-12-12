@@ -176,3 +176,17 @@ Chaque lot se termine par un test manette réel avant le suivant. Toute touche p
 3. Curseur virtuel : CommonUI ou maison ?
 4. Icônes de boutons : jeu maison ou glyphes Steam ?
 5. Visée assistée : oui ou non, et en multijoueur (équité clavier/manette) ?
+
+## 6. Steam Deck Verified (2026-12-04)
+
+Corrections faites après le test Valve du 03/12 (build 26853134, résultat « Playable »). Compilé, **pas encore joué**.
+
+| Point Valve | Correction | Où |
+|---|---|---|
+| Clavier virtuel | Un champ de texte qui prend le focus à la manette (Deck ou Big Picture) ouvre le clavier flottant Steam à côté du champ ; fermeture suivie par `FloatingGamepadTextInputDismissed_t`. Tous les champs du jeu sont couverts sans toucher aux widgets. | `Plugins/SteamWrapper/.../SteamFloatingKeyboardSubsystem.cpp` |
+| Icônes manette | `FInputSystemDeviceTracker` (pré-processeur Slate) suit l'appareil réel : manette = bouton ou stick/gâchette au-delà de 0.35 ; clavier = touche ou clic. Sur Deck, trackpads, écran tactile et gyro (vus comme souris) ne basculent jamais. Il règle la variable BP `CurrentControllerType` d'`InputsComponentBP` (0 clavier, 1 manette), déjà lue par `Lib_InputSystem.GetCurrentInputForControllerType`. 32 icônes `T_Gamepad_*` dans `/Game/Inputs/GamepadGlyphs` (sources PNG dans `Plugins/InputSystem/Resources/GamepadGlyphs`), ajoutées à la table `Key:Icon` de `W_InputComboDIsplay`. | `InputDeviceTracker.cpp`, `InputsComponent.cpp` |
+| Config manette par défaut | `[/Script/InputSystem.InputSystemGamepadSettings]` dans `DefaultGame.ini` : 84 boutons et 13 axes ajoutés à l'exécution aux presets sans affectation manette, jamais sur un preset que le joueur a réassigné (`PlayerEditedPresets` dans GameUserSettings). View et Menu sont des touches de couche (accord avec un bouton, action propre au relâché seul). Dans les menus à curseur : stick droit = pointeur, RT/A = clic, LT = clic droit, B = Échap. | `InputsComponent.cpp`, `InputSystemGamepadSettings.h` |
+| Performances Deck | `USteamDeckPresetSubsystem` écrit une fois sur Deck, via le `Scalability_Manager` : préréglage Low du jeu, GI et AO coupés, 30 i/s max. `[/Script/WidgetBase.SteamDeckPresetSettings]`, versionné (`PresetVersion`). | `Plugins/WidgetBase/.../SteamDeckPresetSubsystem.cpp` |
+| Lisibilité | Option « Text Size » (Gameplay > Interface), 1.0 à 1.6. Sur Deck : minimum 12 px et taille 1.15 par défaut, appliqués à tous les textes UMG à l'écran (pas aux widgets 3D) et aux pages de réglages natives. **Sur PC, rien ne change tant que le joueur ne touche pas l'option.** | `Plugins/InputSystem/.../InputSystemTextScale.cpp` |
+
+Détection Deck : variable d'environnement `SteamDeck=1` ou APU du Deck (`FPlatformMisc::IsDeviceHandheld`).

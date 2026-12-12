@@ -1,0 +1,185 @@
+﻿ID station;Relais;Nom Outliner;Asset;X_cm;Y_cm;Z_cm;Nombre de lignes;Lignes QTrain;Objet
+RelayAgadez48429;RelayAgadez;QLevel_Relay_RelayAgadez;Q_L_Sky_RelayPlanetary;-62450809,130518;-160953398,617846;-49995740,302636;4;OKO254, PTI244, GGU718, GUH623;QLevel_Relay_Actor_C_1
+RelayAguilal97075;RelayAguilal;QLevel_Relay_RelayAguilal;Q_EarthICLABRelayA;46018079,831214;-168434553,348735;-52116898,923975;3;PCS079, WZX360, TNU990;QLevel_Relay_Actor_C_57
+RelayAlbuquerque;RelayAlbuquerque;QLevel_Relay_RelayAlbuquerque;Q_L_RelayPlanetary_Sangline_B2;224606956,237781;194388026,018167;-203722548,177364;3;EEA484, ZBH679, UBL466;QLevel_Relay_Actor_C_183
+RelayAlger55076;RelayAlger;QLevel_Relay_RelayAlger;Q_L_RelayPlanetary_Sangline_B1;-30407222,444858;-69143553,25394;-9023857,010511;4;ZMS606, VBZ442, JHW185, IMC711;QLevel_Relay_Actor_C_68
+RelayAmazone88276;RelayAmazone;QLevel_Relay_RelayAmazone;Q_EarthICLABRelayA;247606984,017022;-162643013,08297;-201896868,78253;3;JYH728, UKL856, PNG767;QLevel_Relay_Actor_C_79
+RelayAmman10318;RelayAmman;QLevel_Relay_RelayAmman;Q_L_RelayPlanetary_Sangline_B1;-175433443,075269;-59933163,953177;-59422963,393785;2;MOH755, AHT400;QLevel_Relay_Actor_C_90
+RelayAmsterdam51099;RelayAmsterdam;QLevel_Relay_RelayAmsterdam;Q_L_RelayPlanetary_Cyborg_A1;-40137105,791527;1690166,623518;-2485257,362621;5;TSJ746, IFT124, IZK155, RGN576, ERT311;QLevel_Relay_Actor_C_8
+RelayAnkara900;RelayAnkara;QLevel_Relay_RelayAnkara;Q_EarthICLABRelayB;-147923356,144879;-29139855,957987;-37700716,666874;3;EET143, RHN552, LAA840;QLevel_Relay_Actor_C_101
+RelayAntalya56617;RelayAntalya;QLevel_Relay_RelayAntalya;Q_EarthICLABRelayB;-143718835,185349;-50200447,636658;-38591807,7053;2;DRB855, ESV851;QLevel_Relay_Actor_C_112
+RelayAntananarivo55549;RelayAntananarivo;QLevel_Relay_RelayAntananarivo;Q_L_Sky_RelayPlanetary;-221173570,304609;-226641510,337496;-277133841,235374;4;ILL317, XWD645, CGD002, IJV879;QLevel_Relay_Actor_C_43
+RelayAntartica;RelayAntartica;QLevel_Relay_RelayAntartica;Q_EarthICLABRelayB;-64450402,108119;-227921766,843914;-530271465,258415;4;ZLB723, GUP151, REY229, MYK789;QLevel_Relay_Actor_C_175
+RelayAousserd54154;RelayAousserd;QLevel_Relay_RelayAousserd;Q_L_RelayPlanetary_Sangline_B1;45727755,494035;-127547626,302229;-30254400,702288;2;TNU990, HHB753;QLevel_Relay_Actor_C_123
+RelayAssam;RelayAssam;QLevel_Relay_RelayAssam;Q_L_Sky_RelayPlanetary;-294885732,44952;93164627,227607;-238546458,040422;4;GVP074, JJM743, PCH552, DUX045;QLevel_Relay_Actor_C_50
+RelayAtbara60981;RelayAtbara;QLevel_Relay_RelayAtbara;Q_L_RelayPlanetary_Cyborg_A1;-185328735,633328;-136370000,292736;-98345612,347326;2;KEB622, AYJ437;QLevel_Relay_Actor_C_134
+RelayAthens98204;RelayAthens;QLevel_Relay_RelayAthens;Q_EarthICLABRelayA;-116427604,334852;-49234021,828695;-26123381,445645;2;MUJ084, OUM058;QLevel_Relay_Actor_C_2
+RelayAustralia17071;RelayAustralia;QLevel_Relay_RelayAustralia;Q_EarthICLABRelayA;-228450183,114156;73051302,627453;-527108806,220536;2;YSF752, RSY876;QLevel_Relay_Actor_C_13
+RelayBangkok;RelayBangkok;QLevel_Relay_RelayBangkok;Q_EarthICLABRelayA;-301890248,969362;97802037,324516;-294633510,185278;2;ANY375, PCH552;QLevel_Relay_Actor_C_165
+RelayBangui57941;RelayBangui;QLevel_Relay_RelayBangui;Q_L_RelayPlanetary_Sangline_B2;-112572226,980615;-212437283,805088;-109697764,373737;3;PVV168, RSN123, IWN362;QLevel_Relay_Actor_C_24
+RelayBastia46653;RelayBastia;QLevel_Relay_RelayBastia;Q_EarthICLABRelayA;-56562622,624305;-36266589,501211;-6958116,049992;4;CDY852, HDI760, SZT476, FRP124;QLevel_Relay_Actor_C_35
+RelayBawiti98802;RelayBawiti;QLevel_Relay_RelayBawiti;Q_L_RelayPlanetary_Sangline_B1;-161825115,543068;-105517645,391034;-65311456,72038;2;BXT700, KUV861;QLevel_Relay_Actor_C_136
+RelayBeaufortWest70808;RelayBeaufortWest;QLevel_Relay_RelayBeaufortWest;Q_L_RelayPlanetary_Cyborg_A1;-95910406,250639;-301643361,059788;-284388133,444489;2;YUX735, PWM814;QLevel_Relay_Actor_C_46
+RelayBeijing;RelayBeijing;QLevel_Relay_RelayBeijing;Q_L_Sky_RelayPlanetary;-229007338,092;210726843,243145;-245839147,272515;5;DFO956, HEE967, PIV774, UXR910, OHH654;QLevel_Relay_Actor_C_51
+RelayBelaga;RelayBelaga;QLevel_Relay_RelayBelaga;Q_EarthICLABRelayB;-285493357,240433;103415279,667473;-413234681,946408;3;IXK313, YSF752, ANY375;QLevel_Relay_Actor_C_171
+RelayBerlin4748;RelayBerlin;QLevel_Relay_RelayBerlin;Q_EarthICLABRelayB;-68144547,250401;13264067,834412;-7580680,686841;3;CVT406, JZD970, XAU415;QLevel_Relay_Actor_C_52
+RelayBilbao25681;RelayBilbao;QLevel_Relay_RelayBilbao;Q_L_RelayPlanetary_Cyborg_A1;-21547671,577353;-32131601,14969;-2304973,388797;2;AUZ992, KGL558;QLevel_Relay_Actor_C_4
+RelayBogota;RelayBogota;QLevel_Relay_RelayBogota;Q_L_RelayPlanetary_Sangline_B1;303774486,01358;-42442187,216637;-232973368,565657;4;IER317, ZLH820, GAL747, LCC342;QLevel_Relay_Actor_C_158
+RelayBrasilia;RelayBrasilia;QLevel_Relay_RelayBrasilia;Q_L_Sky_RelayPlanetary;226983522,054094;-208049628,425012;-232843417,078168;4;KBK481, XUG696, JYH728, VNX376;QLevel_Relay_Actor_C_155
+RelayBulgarie63911;RelayBulgarie;QLevel_Relay_RelayBulgarie;Q_EarthICLABRelayA;-115578907,48656;-29630884,920069;-22964978,410936;3;MUJ084, PRG730, CTE095;QLevel_Relay_Actor_C_140
+RelayBuraydah17355;RelayBuraydah;QLevel_Relay_RelayBuraydah;Q_L_RelayPlanetary_Cyborg_A1;-207555217,149664;-79998864,348461;-90384495,702061;2;DDA501, UTT625;QLevel_Relay_Actor_C_53
+RelayBurudin37476;RelayBurudin;QLevel_Relay_RelayBurudin;Q_EarthICLABRelayA;-164759707,657188;-234227826,395331;-179158469,482495;3;EYY006, MYC439, TRA071;QLevel_Relay_Actor_C_54
+RelayCaireau95821;RelayLibya;QLevel_Relay_RelayLibya;Q_L_Sky_RelayPlanetary;-142000791,94115;-127909351,908301;-63283221,455094;5;ZKV667, TZJ792, BXT700, DOH390, CHV597;QLevel_Relay_Actor_C_55
+RelayCairo37104;RelayCairo;QLevel_Relay_RelayCairo;Q_EarthICLABRelayA;-158231313,286104;-79285190,016122;-53656162,848366;3;KUV861, VUS295, XZI786;QLevel_Relay_Actor_C_56
+RelayCameroun17404;RelayCameroun;QLevel_Relay_RelayCameroun;Q_L_RelayPlanetary_Sangline_B2;-77106161,348998;-207562444,305691;-89328133,8178;3;CJZ637, TWE932, SSY457;QLevel_Relay_Actor_C_58
+RelayCapeTown70994;RelayCapeTown;QLevel_Relay_RelayCapeTown;Q_L_Sky_RelayPlanetary;-78273174,310872;-308619913,867901;-295510639,3467;5;YUX735, MYK789, YXX655, ZDI695, AZN578;QLevel_Relay_Actor_C_44
+RelayCaspe50556;RelayCaspe;QLevel_Relay_RelayCaspe;Q_EarthICLABRelayA;-19969570,950107;-44343607,201465;-3630165,502496;3;ONG500, YMS027, HNL925;QLevel_Relay_Actor_C_59
+RelayCentralAfrica34049;RelayCentralAfrica;QLevel_Relay_RelayCentralAfrica;Q_EarthICLABRelayA;-95934991,593549;-181245573,707772;-74845345,507094;2;PXF793, GGU718;QLevel_Relay_Actor_C_60
+RelayChengdu;RelayChengdu;QLevel_Relay_RelayChengdu;Q_L_RelayPlanetary_Sangline_B1;-269534397,215703;159276399,415954;-261800097,958088;4;HEE967, GVP074, MNP545, IUK294;QLevel_Relay_Actor_C_166
+RelayChiraz2084;RelayChiraz;QLevel_Relay_RelayChiraz;Q_EarthICLABRelayB;-233321556,520877;-28619077,995362;-103384812,41044;4;FJP286, ROL177, AGC237, GIK308;QLevel_Relay_Actor_C_138
+RelayCincinnati;RelayCincinnati;QLevel_Relay_RelayCincinnati;Q_EarthICLABRelayB;232184287,729044;116545571,500295;-134519391,205443;3;PBE048, NAO095, GBB679;QLevel_Relay_Actor_C_147
+RelayComoros88585;RelayComoros;QLevel_Relay_RelayComoros;Q_EarthICLABRelayB;-212666968,566862;-220271530,780249;-231328327,421248;2;OEN725, NLN186;QLevel_Relay_Actor_C_61
+RelayCordoue82911;RelayCordoue;QLevel_Relay_RelayCordoue;Q_L_RelayPlanetary_Cyborg_A1;-3471882,2496;-58594072,057765;-5238240,837729;2;VAT084, TIN031;QLevel_Relay_Actor_C_144
+RelayCorogne98366;RelayCorogne;QLevel_Relay_RelayCorogne;Q_EarthICLABRelayB;13255572,081229;-30751998,064046;-1590499,724624;2;FJS613, SHF133;QLevel_Relay_Actor_C_62
+RelayCroatia33576;RelayCroatia;QLevel_Relay_RelayCroatia;Q_EarthICLABRelayA;-75862345,635423;-20137399,969164;-9743832,611227;3;PCF317, LBJ067, WXC021;QLevel_Relay_Actor_C_63
+RelayCyprus30151;RelayCyprus;QLevel_Relay_RelayCyprus;Q_EarthICLABRelayB;-158031013,326566;-51829044,102242;-46644045,960528;3;ESV851, MUV543, IWF399;QLevel_Relay_Actor_C_64
+RelayDallas;RelayDallas;QLevel_Relay_RelayDallas;Q_EarthICLABRelayB;242840574,678739;152279648,145937;-180113237,107572;3;TNU896, PBE048, UBL466;QLevel_Relay_Actor_C_179
+RelayDenver;RelayDenver;QLevel_Relay_RelayDenver;Q_L_RelayPlanetary_Sangline_B2;205140665,781449;199474360,664305;-178567198,918192;2;ZBH679, AHE868;QLevel_Relay_Actor_C_178
+RelayDireDawa94566;RelayDireDawa;QLevel_Relay_RelayDireDawa;Q_EarthICLABRelayA;-206833577,383074;-147529482,360114;-126205927,813602;2;HLL817, RSV105;QLevel_Relay_Actor_C_129
+RelayDjamena96254;RelayDjamena;QLevel_Relay_RelayDjamena;Q_EarthICLABRelayB;-111208706,987495;-191436084,243303;-89601537,127167;4;RSN123, CJZ637, JFZ284, PXF793;QLevel_Relay_Actor_C_65
+RelayDjibouti93104;RelayDjibouti;QLevel_Relay_RelayDjibouti;Q_EarthICLABRelay_Djibouti;-213464253,338575;-138583235,693624;-127174095,146183;3;HLL817, YEY620, PXI049;QLevel_Relay_Actor_C_66
+RelayDubai79142;RelayDubai;QLevel_Relay_RelayDubai;Q_L_Sky_RelayPlanetary;-248400538,75051;-46111879,629021;-123240778,530248;4;HYW397, RPF902, UPO973, AGC237;QLevel_Relay_Actor_C_67
+RelayDurango;RelayDurango;QLevel_Relay_RelayDurango;Q_EarthICLABRelayA;261602973,992473;162159906,779366;-236905108,283812;3;SFT839, MAN857, TNU896;QLevel_Relay_Actor_C_161
+RelayDurban83671;RelayDurban;QLevel_Relay_RelayDurban;Q_L_RelayPlanetary_Sangline_B2;-130509802,054624;-289177169,571452;-295049020,450953;2;FJH640, ZDI695;QLevel_Relay_Actor_C_69
+RelayElCalafate;RelayElCalafate;QLevel_Relay_RelayElCalafate;Q_L_Sky_RelayPlanetary;209516222,308729;-200336854,565622;-452403397,431062;3;BKZ772, GUP151, FOZ790;QLevel_Relay_Actor_C_154
+RelayErbil3076;RelayErbil;QLevel_Relay_RelayErbil;Q_L_RelayPlanetary_Sangline_B1;-189952101,078853;-29104723,201619;-64535484,585178;2;FJP286, MOH755;QLevel_Relay_Actor_C_70
+RelayFairbanks;RelayFairbanks;QLevel_Relay_RelayFairbanks;Q_EarthICLABRelayB;72135358,605468;270673577,546861;-166939558,487128;3;XVD996, UOY616, KFW771;QLevel_Relay_Actor_C_148
+RelayFes56184;RelayFes;QLevel_Relay_RelayFes;Q_EarthICLABRelayB;-2531437,077812;-86796908,119316;-11781691,860583;4;SRJ079, MWO407, JRB464, AON974;QLevel_Relay_Actor_C_71
+RelayFinistere32181;RelayFinistere;QLevel_Relay_RelayFinistere;Q_EarthICLABRelayB;-5529518,438041;-3924760,660954;-10710,427802;2;NPC253, OAV032;QLevel_Relay_Actor_C_72
+RelayFlorence40375;RelayFlorence;QLevel_Relay_RelayFlorence;Q_EarthICLABRelayB;-54130422,126431;-26002168,661614;-5645549,300287;2;FRP124, HWF559;QLevel_Relay_Actor_C_73
+RelayGaborone30814;RelayGaborone;QLevel_Relay_RelayGaborone;Q_L_RelayPlanetary_Sangline_B1;-122773772,518752;-284717492,408982;-246250115,447764;3;MPP430, GLS705, WYV501;QLevel_Relay_Actor_C_74
+RelayGambela93672;RelayGambela;QLevel_Relay_RelayGambela;Q_L_RelayPlanetary_Sangline_B1;-193707257,504494;-175243971,998319;-136072351,499826;2;ACL011, FSJ930;QLevel_Relay_Actor_C_75
+RelayGibraltar21384;RelayGibraltar;QLevel_Relay_RelayGibraltar;Q_L_Sky_RelayPlanetary;6545177,529751;-69076461,454493;-6853685,499866;3;SRJ079, CRP574, RYM012;QLevel_Relay_Actor_C_45
+RelayGraz14816;RelayGraz;QLevel_Relay_RelayGraz;Q_EarthICLABRelayA;-74322015,05385;-7535715,894618;-8579886,760819;3;CVT406, WRJ970, WXC021;QLevel_Relay_Actor_C_76
+RelayGuatemala;RelayGuatemala;QLevel_Relay_RelayGuatemala;Q_EarthICLABRelayA;300981047,497795;66169106,105924;-238218894,73301;3;KSZ217, IFC842, GAL747;QLevel_Relay_Actor_C_160
+RelayHarare35471;RelayHarare;QLevel_Relay_RelayHarare;Q_L_RelayPlanetary_Cyborg_A1;-150163026,700986;-265428196,588686;-226942814,470288;3;BVD171, BLN705, EHJ670;QLevel_Relay_Actor_C_77
+RelayHarcourt31549;RelayHarcourt;QLevel_Relay_RelayHarcourt;Q_L_RelayPlanetary_Cyborg_A1;-24756401,259229;-204716464,626519;-75814150,753052;2;KBO917, JCN724;QLevel_Relay_Actor_C_78
+RelayHargeisa75929;RelayHargeisa;QLevel_Relay_RelayHargeisa;Q_EarthICLABRelayA;-229759325,106802;-140765532,909548;-148651798,461769;3;MGD988, PXI049, ZAI050;QLevel_Relay_Actor_C_80
+RelayHawai;RelayHawai;QLevel_Relay_RelayHawai;Q_EarthICLABRelayA;118974104,012353;281435629,58135;-406308019,318362;3;HKS572, TIN687, FKH096;QLevel_Relay_Actor_C_174
+RelayIceLand11300;RelayIceLand;QLevel_Relay_RelayIceLand;Q_EarthICLABRelayA;42312008,722148;118498303,066717;-25713000,591727;2;DVK444, COZ401;QLevel_Relay_Actor_C_81
+RelayIsparta2023;RelayIsparta;QLevel_Relay_RelayIsparta;Q_L_RelayPlanetary_Cyborg_A1;-146468663,570571;-41778757,304914;-38521925,575433;2;EET143, DRB855;QLevel_Relay_Actor_C_139
+RelayIstanbul98448;RelayIstanbul;QLevel_Relay_RelayIstanbul;Q_L_Sky_RelayPlanetary;-131779308,376852;-27239864,946209;-28730562,100308;5;JJL701, CTE095, RHN552, ILL214, TFS684;QLevel_Relay_Actor_C_47
+RelayJamaica44715;RelayJamaica;QLevel_Relay_RelayJamaica;Q_L_Sky_RelayPlanetary;285731770,444209;20796629,111797;-179260269,882455;5;ZLH820, KSZ217, GBB679, HYV174, OMY330;QLevel_Relay_Actor_C_82
+RelayJeddah72325;RelayJeddah;QLevel_Relay_RelayJeddah;Q_EarthICLABRelayB;-213365604,457204;-111632159,646241;-109818275,124938;2;YWH546, ICD656;QLevel_Relay_Actor_C_83
+RelayJerusalem16623;RelayJerusalem;QLevel_Relay_RelayJerusalem;Q_EarthICLABRelayA;-170663145,907853;-65630059,015228;-57572555,945901;5;MUV543, WGM986, OIF513, AHT400, VUS295;QLevel_Relay_Actor_C_84
+RelayJinquan;RelayJinquan;QLevel_Relay_RelayJinquan;Q_L_RelayPlanetary_Sangline_B2;-254929963,296767;159006857,215667;-212720402,853608;2;IUK294, GBU452;QLevel_Relay_Actor_C_176
+RelayJuba20264;RelayJuba;QLevel_Relay_RelayJuba;Q_L_RelayPlanetary_Sangline_B2;-157734770,078807;-202325075,122386;-129759541,750961;2;NNI849, RUW339;QLevel_Relay_Actor_C_85
+RelayKaboul;RelayKaboul;QLevel_Relay_RelayKaboul;Q_EarthICLABRelayB;-259269320,482849;37166313,354426;-137011710,939825;4;ROL177, TLG643, ZYO800, LXX001;QLevel_Relay_Actor_C_164
+RelayKafrEilet95967;RelayKafrEilet;QLevel_Relay_RelayKafrEilet;Q_L_RelayPlanetary_Sangline_B1;-128520062,246782;-80631403,307165;-38463593,590524;2;OEL833, JLA824;QLevel_Relay_Actor_C_86
+RelayKairouan43869;RelayKairouan;QLevel_Relay_RelayKairouan;Q_L_RelayPlanetary_Cyborg_A1;-55781295,24554;-73798687,664653;-13511921,781101;2;IMC711, WEG144;QLevel_Relay_Actor_C_141
+RelayKhartoum70274;RelayKhartoum;QLevel_Relay_RelayKhartoum;Q_L_RelayPlanetary_Cyborg_A1;-170661387,780879;-155439034,98992;-99123931,719627;2;RZP306, IEO493;QLevel_Relay_Actor_C_87
+RelayKikwit9286;RelayKikwit;QLevel_Relay_RelayKikwit;Q_EarthICLABRelayA;-110176114,925932;-248816335,951783;-153141953,739711;3;KRC099, ANE860, RNP975;QLevel_Relay_Actor_C_88
+RelayKimberley57947;RelayKimberley;QLevel_Relay_RelayKimberley;Q_L_RelayPlanetary_Cyborg_A1;-110903070,452241;-295819174,502408;-271415675,307553;2;PWM814, MPP430;QLevel_Relay_Actor_C_89
+RelayKindu21759;RelayKindu;QLevel_Relay_RelayKindu;Q_EarthICLABRelayA;-134538057,373437;-238115796,766515;-155483122,451512;4;GHD218, YNU857, ANE860, UOH198;QLevel_Relay_Actor_C_91
+RelayKiruna;RelayKiruna;QLevel_Relay_RelayKiruna;Q_EarthICLABRelayB;-62131624,045863;105406861,422035;-24235716,959895;3;APA286, TDE274, AKI212;QLevel_Relay_Actor_C_151
+RelayKisangani40909;RelayKisangani;QLevel_Relay_RelayKisangani;Q_L_RelayPlanetary_Sangline_B1;-129784720,477411;-226189587,228351;-135832851,436028;2;YNU857, PVV168;QLevel_Relay_Actor_C_92
+RelayKosti95647;RelayKosti;QLevel_Relay_RelayKosti;Q_EarthICLABRelayB;-158849282,969996;-180884615,814617;-110073546,279752;5;RUW339, RZP306, RTH899, NBJ288, JFZ284;QLevel_Relay_Actor_C_93
+RelayKoundara79515;RelayKoundara;QLevel_Relay_RelayKoundara;Q_EarthICLABRelayA;20902028,045697;-174384365,232996;-52838238,999631;3;VBN261, OZA134, PCS079;QLevel_Relay_Actor_C_11
+RelayKourou;RelayKourou;QLevel_Relay_RelayKourou;Q_EarthICLABRelayA;251769366,222857;-126117548,939241;-170106856,44265;2;UKL856, IER317;QLevel_Relay_Actor_C_159
+RelayKrasnoiarsk;RelayKrasnoiarsk;QLevel_Relay_RelayKrasnoiarsk;Q_EarthICLABRelayA;-220811523,100447;158883170,756177;-152849945,797887;4;KXE030, PIV774, GBU452, LXX001;QLevel_Relay_Actor_C_167
+RelayKuwait27066;RelayKuwait;QLevel_Relay_RelayKuwait;Q_L_RelayPlanetary_Sangline_B2;-217526089,280268;-47949018,053501;-90975352,177383;3;ZKI719, GIK308, IWJ168;QLevel_Relay_Actor_C_94
+RelayLabraq99394;RelayLabraq;QLevel_Relay_RelayLabraq;Q_EarthICLABRelayA;-114672202,674828;-80145505,210244;-32182810,036851;4;OUM058, OEL833, JJL701, IAY838;QLevel_Relay_Actor_C_95
+RelayLekaterinbourg;RelayLekaterinbourg;QLevel_Relay_RelayLekaterinbourg;Q_L_Sky_RelayPlanetary;-179502749,078012;99150860,814438;-73504644,639566;4;ZYO800, ZUV112, KXE030, HTJ490;QLevel_Relay_Actor_C_49
+RelayLiberia72239;RelayLiberia;QLevel_Relay_RelayLiberia;Q_L_Sky_RelayPlanetary;38056379,786883;-207586142,046412;-78903509,251851;5;OZA134, KBK481, JTD276, JCN724, WZX360;QLevel_Relay_Actor_C_96
+RelayLilongwe65431;RelayLilongwe;QLevel_Relay_RelayLilongwe;Q_L_RelayPlanetary_Cyborg_A1;-171906772,508626;-250260261,345343;-222360392,882046;2;MJD396, BLN705;QLevel_Relay_Actor_C_97
+RelayLima;RelayLima;QLevel_Relay_RelayLima;Q_EarthICLABRelayB;306912206,724276;-81968355,86974;-302040283,651589;2;LCC342, YPS949;QLevel_Relay_Actor_C_146
+RelayLimoges58164;RelayLimoges;QLevel_Relay_RelayLimoges;Q_L_RelayPlanetary_Cyborg_A1;-25274932,118345;-17886230,849358;-1428998,577011;3;RYX174, IFT124, FDK598;QLevel_Relay_Actor_C_7
+RelayLisbonne57056;RelayLisbonne;QLevel_Relay_RelayLisbonne;Q_EarthICLABRelayB;21303345,879828;-53557991,312793;-5187110,877565;2;MVK255, KSC685;QLevel_Relay_Actor_C_98
+RelayLiverpool99382;RelayLiverpool;QLevel_Relay_RelayLiverpool;Q_EarthICLABRelayB;-10152602,438344;21177601,729881;-762312,532255;3;XEM484, HYI101, GPE671;QLevel_Relay_Actor_C_99
+RelayLondon59223;RelayRennak;QLevel_Relay_RelayRennak;Q_L_RelayPlanetary_Sangline_B2;-10153600,362154;-5082345,936518;-142934,475279;3;OAV032, FDK598, GPE671;QLevel_Relay_Actor_C_9
+RelayLongyearbyen;RelayLongyearbyen;QLevel_Relay_RelayLongyearbyen;Q_EarthICLABRelayB;-40112295,585903;155434687,264989;-43378845,834284;3;TDE274, LGV955, TAD490;QLevel_Relay_Actor_C_152
+RelayLosAngeles;RelayLosAngeles;QLevel_Relay_RelayLosAngeles;Q_EarthICLABRelayA;222125692,803645;216921609,920761;-247463090,866906;3;MAN857, IVX973, EEA484;QLevel_Relay_Actor_C_168
+RelayLuanda78355;RelayLuanda;QLevel_Relay_RelayLuanda;Q_EarthICLABRelayB;-74340368,473134;-268040531,763382;-163734355,918309;3;KRC099, HGV829, BDS647;QLevel_Relay_Actor_C_100
+RelayLuena27002;RelayLuena;QLevel_Relay_RelayLuena;Q_EarthICLABRelayB;-127164674,514131;-261931644,154846;-189418666,54722;3;LDJ758, GHD218, MYC439;QLevel_Relay_Actor_C_14
+RelayLyon61665;RelayLyon;QLevel_Relay_RelayLyon;Q_L_RelayPlanetary_Sangline_B1;-38286585,693594;-18506608,525137;-2790764,553804;3;TSJ746, JCD887, FNU960;QLevel_Relay_Actor_C_5
+RelayMadinah72996;RelayMadinah;QLevel_Relay_RelayMadinah;Q_EarthICLABRelayA;-205394850,182362;-101228856,46894;-96852872,674689;2;PTB677, YWH546;QLevel_Relay_Actor_C_102
+RelayMadrid33164;RelayMadrid;QLevel_Relay_RelayMadrid;Q_EarthICLABRelayB;-2082148,881553;-45076295,109867;-2814562,668976;5;EKU488, AUZ992, OLY952, HNL925, TIN031;QLevel_Relay_Actor_C_103
+RelayMara86332;RelayMara;QLevel_Relay_RelayMara;Q_L_RelayPlanetary_Sangline_B1;-111183661,487793;-150568091,348764;-60765815,127621;4;ETH794, IVS322, DOH390, OKO254;QLevel_Relay_Actor_C_104
+RelayMarrakech75462;RelayMarrakech;QLevel_Relay_RelayMarrakech;Q_L_RelayPlanetary_Cyborg_A1;17547674,197082;-110925231,012899;-20387395,642593;2;HHB753, JRB464;QLevel_Relay_Actor_C_143
+RelayMaryRiver;RelayMaryRiver;QLevel_Relay_RelayMaryRiver;Q_EarthICLABRelayA;78872965,97229;181350044,578832;-68774831,005891;4;IPR232, DVK444, UOY616, LGV955;QLevel_Relay_Actor_C_149
+RelayMassifCentral86690;RelayFrance;QLevel_Relay_RelayFrance;Q_EarthICLABRelayB;-28490060,324792;-25402612,53487;-2099727,555572;5;RYX174, VDG528, KGL558, JCD887, YMS027;QLevel_Relay_Actor_C_105
+RelayMaun73362;RelayMaun;QLevel_Relay_RelayMaun;Q_L_RelayPlanetary_Cyborg_A1;-120184885,533541;-277261175,894556;-218192590,102658;4;GLS705, LDJ758, PZS147, BVD171;QLevel_Relay_Actor_C_106
+RelayMayotte98106;RelayMayotte;QLevel_Relay_RelayMayotte;Q_EarthICLABRelayA;-216162413,887836;-218915222,825273;-237209679,622197;2;NLN186, CGD002;QLevel_Relay_Actor_C_107
+RelayMbabane75602;RelayMbabane;QLevel_Relay_RelayMbabane;Q_L_RelayPlanetary_Sangline_B1;-141174496,225412;-280782341,273165;-267625838,667285;2;PGV111, FJH640;QLevel_Relay_Actor_C_108
+RelayMendoza;RelayMendoza;QLevel_Relay_RelayMendoza;Q_EarthICLABRelayA;262171503,681411;-173542530,173977;-367689363,300877;2;MEE748, BKZ772;QLevel_Relay_Actor_C_153
+RelayMexico;RelayMexico;QLevel_Relay_RelayMexico;Q_EarthICLABRelayB;291665503,936387;109561918,341237;-252686071,268366;2;IFC842, SFT839;QLevel_Relay_Actor_C_157
+RelayMoanda50089;RelayMoanda;QLevel_Relay_RelayMoanda;Q_L_RelayPlanetary_Cyborg_A1;-92884391,651298;-244991391,093692;-137642317,469658;2;RNP975, BDH771;QLevel_Relay_Actor_C_12
+RelayMogadishu19916;RelayMogadishu;QLevel_Relay_RelayMogadishu;Q_L_RelayPlanetary_Cyborg_A1;-232072472,18345;-162325641,296526;-173196131,35416;2;ZAI050, SRE662;QLevel_Relay_Actor_C_109
+RelayMombasa10614;RelayMombasa;QLevel_Relay_RelayMombasa;Q_EarthICLABRelayB;-201057295,485298;-207017832,632656;-184178197,311258;4;EYY006, LSI523, SRE662, EMP889;QLevel_Relay_Actor_C_110
+RelayMonaco55451;RelayMonaco;QLevel_Relay_RelayMonaco;Q_EarthICLABRelayB;-41359398,308794;-32531627,726411;-4273767,845689;2;VDG528, CDY852;QLevel_Relay_Actor_C_111
+RelayMoscow;RelayMoscow;QLevel_Relay_RelayMoscow;Q_L_Sky_RelayPlanetary;-118104330,730822;61630026,121163;-27948750,178009;5;ZUV112, CBD393, ILL214, APA286, ZMN741;QLevel_Relay_Actor_C_48
+RelayMouila36649;RelayMouila;QLevel_Relay_RelayMouila;Q_L_RelayPlanetary_Cyborg_A1;-92334105,168917;-230324279,794074;-118982095,166514;2;BFL534, IWN362;QLevel_Relay_Actor_C_113
+RelayMunich24237;RelayMunich;QLevel_Relay_RelayMunich;Q_L_RelayPlanetary_Cyborg_A1;-61205842,108094;-3940776,639144;-5830168,996541;4;IZK155, FWG611, JZD970, WRJ970;QLevel_Relay_Actor_C_114
+RelayMurcie93620;RelayMurcie;QLevel_Relay_RelayMurcie;Q_EarthICLABRelayA;-11842374,446325;-63014208,286021;-6293383,071797;3;VAT084, RYC137, JHW185;QLevel_Relay_Actor_C_115
+RelayMuscat93477;RelayMuscat;QLevel_Relay_RelayMuscat;Q_L_Sky_RelayPlanetary;-258464266,892145;-45652505,928953;-136570909,681066;3;WRG226, AZU185, UPO973;QLevel_Relay_Actor_C_116
+RelayNagpur;RelayNagpur;QLevel_Relay_RelayNagpur;Q_EarthICLABRelayA;-299499717,574837;21813289,975042;-213090237,571763;3;JJM743, TLG643, FHW052;QLevel_Relay_Actor_C_163
+RelayNairobi6558;RelayNairobi;QLevel_Relay_RelayNairobi;Q_L_RelayPlanetary_Sangline_B2;-194267460,286909;-193010059,710213;-155843062,628004;2;FSJ930, LSI523;QLevel_Relay_Actor_C_117
+RelayNampula69337;RelayNampula;QLevel_Relay_RelayNampula;Q_EarthICLABRelayB;-192716320,634122;-239844965,866845;-237225068,490974;4;EMP889, OEN725, GUA542, MJD396;QLevel_Relay_Actor_C_118
+RelayNigeria4962;RelayNigeria;QLevel_Relay_RelayNigeria;Q_L_RelayPlanetary_Cyborg_A1;-55317326,217626;-191077122,392013;-69741791,887326;3;SNZ493, SSY457, KBO917;QLevel_Relay_Actor_C_119
+RelayOpuwo86113;RelayOpuwo;QLevel_Relay_RelayOpuwo;Q_EarthICLABRelayB;-83883630,820633;-286258489,021395;-207056616,744885;2;TJN208, HGV829;QLevel_Relay_Actor_C_120
+RelayOslo48844;RelayOslo;QLevel_Relay_RelayOslo;Q_EarthICLABRelayB;-56210699,939598;54074587,751383;-9653994,187188;3;CBD393, XAU415, HTS358;QLevel_Relay_Actor_C_121
+RelayOuargla81340;RelayOuargla;QLevel_Relay_RelayOuargla;Q_L_Sky_RelayPlanetary;-37403786,130315;-92504220,185388;-15273226,761177;3;MWO407, EIS274, ZMS606;QLevel_Relay_Actor_C_122
+RelayOumHadjer41965;RelayOumHadjer;QLevel_Relay_RelayOumHadjer;Q_L_RelayPlanetary_Sangline_B1;-138160355,025139;-164703165,57948;-83326022,236551;2;RTH899, ETH794;QLevel_Relay_Actor_C_132
+RelayOutjo77674;RelayOutjo;QLevel_Relay_RelayOutjo;Q_L_RelayPlanetary_Sangline_B2;-90155135,038678;-290307216,060259;-223614056,26972;2;XWD517, PZS147;QLevel_Relay_Actor_C_124
+RelayPalma72569;RelayPalma;QLevel_Relay_RelayPalma;Q_EarthICLABRelayB;-29837964,713874;-52698120,659572;-5545508,223685;2;VBZ442, ONG500;QLevel_Relay_Actor_C_125
+RelayPalmyre67460;RelayPalmyre;QLevel_Relay_RelayPalmyre;Q_EarthICLABRelayA;-168166889,666835;-33974138,267528;-49152340,362075;3;IWF399, LAA840, WGM986;QLevel_Relay_Actor_C_126
+RelayPerth;RelayPerth;QLevel_Relay_RelayPerth;Q_L_Sky_RelayPlanetary;-230887835,484709;-22022801,493429;-537431134,773446;5;RSY876, ZLB723, CSI392, ILL317, IWA412;QLevel_Relay_Actor_C_172
+RelayPortGentil66273;RelayPortGentil;QLevel_Relay_RelayPortGentil;Q_L_Sky_RelayPlanetary;-61940401,232272;-243109494,706848;-121798160,481826;5;BDH771, BFL534, CAC418, BDS647, TWE932;QLevel_Relay_Actor_C_127
+RelayPortNolloth2740;RelayPortNolloth;QLevel_Relay_RelayPortNolloth;Q_EarthICLABRelayA;-73383657,96195;-304802861,85597;-264363550,588335;2;AZN578, NRN215;QLevel_Relay_Actor_C_128
+RelayPretoria73524;RelayPretoria;QLevel_Relay_RelayPretoria;Q_L_RelayPlanetary_Cyborg_A1;-142558199,698472;-275143359,262491;-245737476,694346;2;EHJ670, PGV111;QLevel_Relay_Actor_C_15
+RelayQaryat23325;RelayQaryat;QLevel_Relay_RelayQaryat;Q_L_RelayPlanetary_Sangline_B2;-84657235,020607;-112651733,624037;-32818905,123401;4;IAY838, OEI742, WEB638, HDX425;QLevel_Relay_Actor_C_135
+RelayRabak12753;RelayRabak;QLevel_Relay_RelayRabak;Q_EarthICLABRelayA;-176969485,294674;-174992282,514851;-119937701,485475;3;ACL011, YZR050, NBJ288;QLevel_Relay_Actor_C_131
+RelayRafha28238;RelayRafha;QLevel_Relay_RelayRafha;Q_L_RelayPlanetary_Cyborg_A1;-201496489,16284;-62469175,73771;-79828992,173613;2;IWJ168, MKC079;QLevel_Relay_Actor_C_16
+RelayReykjavik;RelayReykjavik;QLevel_Relay_RelayReykjavik;Q_EarthICLABRelayB;28907111,672692;90088526,657341;-14332018,550648;4;COZ401, XEM484, AKI212, GTT782;QLevel_Relay_Actor_C_150
+RelayRiyad64503;RelayRiyad;QLevel_Relay_RelayRiyad;Q_L_RelayPlanetary_Cyborg_A1;-215980161,969406;-73023775,249073;-96090468,047967;3;RGH886, DDA501, ZKI719;QLevel_Relay_Actor_C_137
+RelayRiyadh61677;RelayRiyadh;QLevel_Relay_RelayRiyadh;Q_L_RelayPlanetary_Cyborg_A1;-225883118,790938;-77250811,822291;-107653177,892041;3;POG388, RGH886, HYW397;QLevel_Relay_Actor_C_17
+RelayRome77342;RelayRome;QLevel_Relay_RelayRome;Q_EarthICLABRelayB;-67471636,078612;-35706623,918238;-9218946,905281;2;HDI760, ASX953;QLevel_Relay_Actor_C_18
+RelayRwanda6186;RelayRwanda;QLevel_Relay_RelayRwanda;Q_EarthICLABRelayA;-157603265,70166;-228369569,741286;-162247868,069384;3;UOH198, TRA071, NNI849;QLevel_Relay_Actor_C_19
+RelaySaguenay;RelaySaguenay;QLevel_Relay_RelaySaguenay;Q_L_Sky_RelayPlanetary;181106170,613224;110009640,860207;-78912111,191712;4;ZLU057, IPR232, KHZ470, MDS079;QLevel_Relay_Actor_C_162
+RelaySalamanque99471;RelaySalamanque;QLevel_Relay_RelaySalamanque;Q_L_RelayPlanetary_Cyborg_A1;8786579,074572;-41020655,571925;-2660298,154835;3;KSC685, SHF133, OLY952;QLevel_Relay_Actor_C_3
+RelaySanaa70808;RelaySanaa;QLevel_Relay_RelaySanaa;Q_EarthICLABRelayA;-221389439,860174;-122828772,355602;-125026686,887693;4;DWA434, ICD656, YEY620, SWN134;QLevel_Relay_Actor_C_20
+RelaySantaCruz;RelaySantaCruz;QLevel_Relay_RelaySantaCruz;Q_L_RelayPlanetary_Sangline_B1;268824053,077354;-165985953,928744;-281085512,332916;4;YPS949, MEE748, ABC987, PNG767;QLevel_Relay_Actor_C_156
+RelaySaoPaulo;RelaySaoPaulo;QLevel_Relay_RelaySaoPaulo;Q_EarthICLABRelayB;212883854,45594;-229868128,473598;-262886642,861387;2;XUG696, ABC987;QLevel_Relay_Actor_C_145
+RelaySardinia37482;RelaySardinia;QLevel_Relay_RelaySardinia;Q_L_RelayPlanetary_Cyborg_A1;-57211715,262002;-50186656,374445;-8875732,670346;2;OHF514, SZT476;QLevel_Relay_Actor_C_21
+RelaySebha63801;RelaySebha;QLevel_Relay_RelaySebha;Q_EarthICLABRelayA;-88691672,516517;-128452190,552953;-40696185,542672;2;IVS322, OEI742;QLevel_Relay_Actor_C_22
+RelaySekota31925;RelaySekota;QLevel_Relay_RelaySekota;Q_EarthICLABRelayB;-197295730,51652;-154043591,414652;-121464433,945991;3;RSV105, KEB622, YZR050;QLevel_Relay_Actor_C_23
+RelaySeville23828;RelaySeville;QLevel_Relay_RelaySeville;Q_EarthICLABRelayA;5562519,664862;-57025850,045841;-5014691,344908;4;CRP574, EKU488, RYC137, MVK255;QLevel_Relay_Actor_C_25
+RelayShaddah39041;RelayShaddah;QLevel_Relay_RelayShaddah;Q_EarthICLABRelayA;-164105624,399345;-135712189,53187;-81735034,380207;3;IEO493, ZKV667, AYJ437;QLevel_Relay_Actor_C_26
+RelaySharurah65556;RelaySharurah;QLevel_Relay_RelaySharurah;Q_L_RelayPlanetary_Cyborg_A1;-228136903,8701;-100411367,1489;-120213435,459516;2;POG388, DWA434;QLevel_Relay_Actor_C_130
+RelaySicilia70750;RelaySicilia;QLevel_Relay_RelaySicilia;Q_EarthICLABRelayA;-78083660,184768;-59309500,856884;-15117493,243613;2;GML619, IHM611;QLevel_Relay_Actor_C_27
+RelaySiwaOasis45688;RelaySiwaOasis;QLevel_Relay_RelaySiwaOasis;Q_EarthICLABRelayB;-130653475,870344;-105075923,62219;-47727466,618201;4;JLA824, TZJ792, XZI786, WEB638;QLevel_Relay_Actor_C_28
+RelaySocotra54392;RelaySocotra;QLevel_Relay_RelaySocotra;Q_EarthICLABRelayA;-258502161,355152;-101732908,304412;-163094153,626322;3;FHW052, MGD988, IBR839;QLevel_Relay_Actor_C_29
+RelaySoussouman;RelaySoussouman;QLevel_Relay_RelaySoussouman;Q_EarthICLABRelayB;-93059621,796114;279339656,510822;-196919361,691954;4;KFW771, DFO956, HTH289, TAD490;QLevel_Relay_Actor_C_177
+RelayStavanger96861;RelayStavanger;QLevel_Relay_RelayStavanger;Q_L_RelayPlanetary_Cyborg_A1;-41426685,627388;50654331,837686;-6733590,956066;3;GTT782, HTS358, ERT311;QLevel_Relay_Actor_C_10
+RelayStuttgart45942;RelayStuttgart;QLevel_Relay_RelayStuttgart;Q_L_RelayPlanetary_Sangline_B1;-60705355,013863;-10193784,938161;-5705302,140743;4;WWC669, PCF317, OGK069, FWG611;QLevel_Relay_Actor_C_6
+RelaySwiss46613;RelaySwiss;QLevel_Relay_RelaySwiss;Q_EarthICLABRelayB;-48310436,503586;-14372709,613759;-3586106,009828;2;FNU960, WWC669;QLevel_Relay_Actor_C_30
+RelayTabuk8258;RelayTabuk;QLevel_Relay_RelayTabuk;Q_EarthICLABRelayA;-179751414,607413;-75521271,861714;-66470030,847992;3;OIF513, WKW196, MKC079;QLevel_Relay_Actor_C_31
+RelayTaiwan;RelayTaiwan;QLevel_Relay_RelayTaiwan;Q_L_RelayPlanetary_Sangline_B1;-256180600,635695;187937615,263034;-332924227,890529;3;GGP776, IXK313, MNP545;QLevel_Relay_Actor_C_170
+RelayTaoudeni78450;RelayTaoudeni;QLevel_Relay_RelayTaoudeni;Q_EarthICLABRelayB;-12916275,226254;-150201254,91399;-37917351,830777;2;GJI988, OOS813;QLevel_Relay_Actor_C_32
+RelayTaoudénit37952;RelayTaoudenit;QLevel_Relay_RelayTaoudenit;Q_EarthICLABRelayB;-35400149,958753;-176645650,798632;-55853498,052272;4;PTI244, VBN261, SNZ493, GJI988;QLevel_Relay_Actor_C_133
+RelayTazrouk4943;RelayTazrouk;QLevel_Relay_RelayTazrouk;Q_L_RelayPlanetary_Cyborg_A1;-39368256,899817;-145846976,343967;-37930800,903584;3;UNH474, GUH623, VKW842;QLevel_Relay_Actor_C_142
+RelayThumrait42295;RelayThumrait;QLevel_Relay_RelayThumrait;Q_L_RelayPlanetary_Sangline_B1;-245913958,312523;-93470184,03473;-138952109,98295;3;IBR839, SWN134, AZU185;QLevel_Relay_Actor_C_33
+RelayTieret58134;RelayTieret;QLevel_Relay_RelayTieret;Q_EarthICLABRelayA;-56275521,251296;-120669298,001704;-29076245,231066;3;UNH474, HDX425, EIS274;QLevel_Relay_Actor_C_34
+RelayTirana48526;RelayTirana;QLevel_Relay_RelayTirana;Q_L_RelayPlanetary_Cyborg_A1;-89514411,840731;-29402589,960379;-14189074,468183;4;ASX953, IHM611, LBJ067, PRG730;QLevel_Relay_Actor_C_36
+RelayTokyo;RelayTokyo;QLevel_Relay_RelayTokyo;Q_EarthICLABRelayB;-180514733,69548;262159348,338123;-316347471,620889;4;UXR910, GGP776, HTH289, FKH096;QLevel_Relay_Actor_C_169
+RelayToliara64005;RelayToliara;QLevel_Relay_RelayToliara;Q_EarthICLABRelayA;-198226421,438688;-247359626,314915;-291635823,804836;2;IJV879, GUA542;QLevel_Relay_Actor_C_37
+RelayToronto;RelayToronto;QLevel_Relay_RelayToronto;Q_L_RelayPlanetary_Sangline_B1;209075239,198898;120021518,320487;-110538963,198853;3;NAO095, ZLU057, KUT922;QLevel_Relay_Actor_C_180
+RelayTsabit34085;RelayTsabit;QLevel_Relay_RelayTsabit;Q_EarthICLABRelayB;-3837476,804167;-121875322,288049;-24213155,89175;3;OOS813, VKW842, AON974;QLevel_Relay_Actor_C_38
+RelayTunis84794;RelayTunis;QLevel_Relay_RelayTunis;Q_EarthICLABRelayA;-60801308,42281;-65805753,128797;-12812474,440143;3;GML619, WEG144, OHF514;QLevel_Relay_Actor_C_39
+RelayVancouver;RelayVancouver;QLevel_Relay_RelayVancouver;Q_L_Sky_RelayPlanetary;157104385,758754;248420085,33092;-192419585,199803;5;IVX973, GBB432, XVD996, HKS572, MLC425;QLevel_Relay_Actor_C_182
+RelayVerone68342;RelayVerone;QLevel_Relay_RelayVerone;Q_L_RelayPlanetary_Cyborg_A1;-59534949,960286;-19358366,703524;-6135254,543677;2;HWF559, OGK069;QLevel_Relay_Actor_C_40
+RelayWalvisBay5157;RelayWalvisBay;QLevel_Relay_RelayWalvisBay;Q_EarthICLABRelayB;-71081482,727645;-297454359,921662;-230566406,717136;4;JCN417, XWD517, NRN215, TJN208;QLevel_Relay_Actor_C_41
+RelayWindhoek98882;RelayWindhoek;QLevel_Relay_RelayWindhoek;Q_L_RelayPlanetary_Sangline_B1;-90631820,916135;-296136912,656057;-244574920,259897;2;WYV501, JCN417;QLevel_Relay_Actor_C_42
+RelayWinnipeg;RelayWinnipeg;QLevel_Relay_RelayWinnipeg;Q_L_RelayPlanetary_Cyborg_A1;183033829,933248;187177358,169449;-137356483,619293;3;AHE868, KUT922, GBB432;QLevel_Relay_Actor_C_181
+RelayYanbu82930;RelayYanbu;QLevel_Relay_RelayYanbu;Q_L_Sky_RelayPlanetary;-191101603,553124;-92575172,213947;-79327327,188033;4;UTT625, WKW196, PTB677, YVM692;QLevel_Relay_Actor_C_0
+RleayWellington;RleayWellington;QLevel_Relay_RleayWellington;Q_EarthICLABRelayA;-2002675,97546;44273220,256571;-632951602,722937;3;TIN687, CSI392, REY229;QLevel_Relay_Actor_C_173

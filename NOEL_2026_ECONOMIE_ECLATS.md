@@ -1,0 +1,189 @@
+# Noël 2026 : économie des Éclats (taux validé, machine construite le 2026-12-11)
+
+Rédigé le 2026-12-11. La monnaie de l'event s'appelle les **Éclats**. Prix réels lus dans les 358 DataAssets d'objets du jeu (`GameShopPrice`, éditeur ouvert, même jour).
+
+## 1. Les deux réglages
+
+- **Taux de change** : 1 Éclat vaut 10 crédits de boutique. Le prix d'un cadeau en Éclats = son prix boutique divisé par 10. Toute la grille suit ce seul chiffre.
+
+- **Gain à la machine** : environ **110 Éclats par minute, 6 700 par heure** (détail au §2).
+
+## 2. La machine punching-ball
+
+- Un coup toutes les 2,4 s (25 par minute), tant que le joueur reste devant.
+- **C'est le serveur qui tire la force du coup**, crédite les Éclats et envoie le résultat au client, qui anime l'aiguille sur cette valeur. Personne ne peut tricher depuis son client.
+- Gain par coup : **1 à 6 Éclats** selon la force (l'aiguille), et **K.O. = 30 Éclats** (environ 1 coup sur 33), avec le son et les ampoules du K.O. déjà en place.
+- Affichage : la notification d'objet du jeu (`+N Christmas Shard`). Le `+N` sur l'écran du compteur n'est pas fait.
+
+## 3. Les cadeaux de Noël (prix réels du jeu)
+
+| Cadeau | Prix boutique | Éclats | Temps à la machine |
+|---|---:|---:|---:|
+| Bonnet de Noël | 550 | 55 | 30 s |
+| Moustache Noël | 1 400 | 140 | 1 min |
+| Casque de garde Noël | 1 000 | 100 | 54 s |
+| Torse A19 Noël | 5 000 | 500 | 4 min |
+| Sac de ville Noël | 450 | 45 | 24 s |
+| Sac sport Noël | 650 | 65 | 35 s |
+| Sac camping Noël | 3 500 | 350 | 3 min |
+| Sac militaire Noël | 5 000 | 500 | 4 min |
+| Sac camouflage Noël | 10 000 | 1 000 | 9 min |
+| Rubis Cube Noël | 120 | 12 | 6 s |
+| Statue d'or Noël | 6 000 | 600 | 5 min |
+| Munitions grenade Noël (x7) | 750 | 75 | 40 s |
+| NashV2 Pistolet Noël | 500 | 50 | 27 s |
+| NashV2 SMG Noël | 1 000 | 100 | 54 s |
+| NashV2 Fusil à pompe Noël | 1 500 | 150 | 1 min |
+| NashV2 Fusil d'assaut Noël | 2 500 | 250 | 2 min |
+| NashV2 Lance-grenades Noël | 7 500 | 750 | 7 min |
+| NashV2 Lance-roquettes Noël | 9 000 | 900 | 8 min |
+| NashV2 Sniper Noël | 10 000 | 1 000 | 9 min |
+
+Les Cocos de Collec (validés en jeu par Benjamin le 2026-12-12) : **1 000 Éclats le sachet scellé**, plus 1 sachet gratuit toutes les 30 min. Le Coco est tiré à l'ouverture, parmi 168 (28 formes x 6 finitions). Détail : `Documentation/QCOLLEC_MACHINE_COCOS.md`.
+
+## 4. Les modules (prix réels du jeu)
+
+| Module | Prix boutique | Éclats | Temps à la machine |
+|---|---:|---:|---:|
+| Transit Transponder | 600 000 | 60 000 | 9.0 h |
+| Fleet Recall | 600 000 | 60 000 | 9.0 h |
+| Leader Protocol | 600 000 | 60 000 | 9.0 h |
+| Construction Matrix | 600 000 | 60 000 | 9.0 h |
+| Orbital Thruster | 400 000 | 40 000 | 6.0 h |
+| Sentry Turret | 350 000 | 35 000 | 5.2 h |
+| Supply Drop | 350 000 | 35 000 | 5.2 h |
+| Medical Drone | 350 000 | 35 000 | 5.2 h |
+| Strike Beacon | 350 000 | 35 000 | 5.2 h |
+| Jump Jacks | 250 000 | 25 000 | 3.7 h |
+| Recruiter Network | 250 000 | 25 000 | 3.7 h |
+| Long-Range Antenna | 180 000 | 18 000 | 2.7 h |
+| Pheromonal Mask | 160 000 | 16 000 | 2.4 h |
+| Voss Countermeasures | 160 000 | 16 000 | 2.4 h |
+| Leg Servomotors | 150 000 | 15 000 | 2.2 h |
+| Second Wind | 150 000 | 15 000 | 2.2 h |
+| Extended Digital Bag | 150 000 | 15 000 | 2.2 h |
+| Atmospheric Regulator | 150 000 | 15 000 | 2.2 h |
+| Optimized Recycler | 150 000 | 15 000 | 2.2 h |
+| Extermination Bounty | 150 000 | 15 000 | 2.2 h |
+| Anti-Voss Bounty | 150 000 | 15 000 | 2.2 h |
+| Reinforced Grip | 150 000 | 15 000 | 2.2 h |
+| Negotiator | 150 000 | 15 000 | 2.2 h |
+| Nano-Drone Repairer | 150 000 | 15 000 | 2.2 h |
+| Nano-Regenerator | 150 000 | 15 000 | 2.2 h |
+| Geologist | 150 000 | 15 000 | 2.2 h |
+| Gravitational Cushion | 150 000 | 15 000 | 2.2 h |
+| Matter Compactor | 150 000 | 15 000 | 2.2 h |
+| Hermetic Case | 150 000 | 15 000 | 2.2 h |
+| Drone Plating | 150 000 | 15 000 | 2.2 h |
+| Kinetic Dampeners | 150 000 | 15 000 | 2.2 h |
+| Dimensional Satchel | 100 000 | 10 000 | 90 min |
+| Kinetic Recuperator | 100 000 | 10 000 | 90 min |
+| Scourge of Machines | 100 000 | 10 000 | 90 min |
+| QPD Decoder | 100 000 | 10 000 | 90 min |
+| Full Hull | 100 000 | 10 000 | 90 min |
+| Bounty Hunter | 100 000 | 10 000 | 90 min |
+| Signature Jammer | 100 000 | 10 000 | 90 min |
+| Subcutaneous Plating | 100 000 | 10 000 | 90 min |
+| Shield Overlay | 50 000 | 5 000 | 45 min |
+| Wasp Nest | 50 000 | 5 000 | 45 min |
+| Hornet Nest | 50 000 | 5 000 | 45 min |
+| Hydroglider | 4 000 | 400 | 4 min |
+| Shell Recycler | 2 500 | 250 | 2 min |
+| Thermal Chamber | 2 500 | 250 | 2 min |
+| Damage Amplifier | 2 500 | 250 | 2 min |
+| Wired Reflexes | 2 500 | 250 | 2 min |
+| War Fortune | 2 500 | 250 | 2 min |
+
+3 modules d'arme sont à 0 crédit dans le jeu (Chargeur rapide, Canon renforcé, Noyau surcadencé) : à prix fixe si on les donne.
+
+## 5. Ce que ça donne pour un joueur
+
+- 10 minutes devant la machine : environ 1 100 Éclats, soit un sniper NashV2 Noël ou un sac camouflage.
+- 1 heure : environ 6 700 Éclats, soit la quasi-totalité des cosmétiques et des armes de Noël.
+- Un module moyen (150 000 crédits, 15 000 Éclats) : un peu plus de 2 h. Un module haut de gamme (600 000 crédits) : 9 h, à étaler sur l'event.
+- La machine tape toute seule quand on reste devant : un joueur qui laisse tourner la nuit (8 h) gagne environ 54 000 Éclats, presque un module haut de gamme. C'est le levier à régler avec le taux de change.
+
+## 6. Ce qui reste à décider
+
+1. Le calendrier : chaque case coûte la valeur de son cadeau en Éclats (grille ci-dessus), ou un prix fixe par case ?
+2. Quels modules entrent dans les cadeaux.
+
+## 7. Ce qui est construit (2026-12-11)
+
+**L'objet Éclat** (`/Game/Items/Noel/Eclat/`)
+- `IDA_Noel26_Eclat` : clé `Noel26Eclat`, pile de 1 000 000, poids 0, prix boutique 0, matière 0, lâchable. Nom et description traduisibles (espace `QItem.Noel26`, clés `Eclat_Name`, `Eclat_Desc`), texte anglais « Christmas Shard ».
+- `IS_Noel26_Eclat` : copie du script d'objet des trophées de monstre, avec le mesh de l'Éclat. `SM_Noel26_Eclat` : cristal doré à trois pointes, 9 cm, collision boîte. `T2D_Noel26_Eclat_Icon` : icône 256 px, mêmes réglages que les icônes de trophées.
+- Inscrit dans `DA_AllRef`, table `ItemKey:DAItem` (358 vers 359 entrées). Sauvegarde de `DA_AllRef` avant écriture dans `Saved/Backup_DA_AllRef_*_avant_eclat`.
+- Source Blender rejouable : `G:\QangaSync\Props\Noel26_Eclat\build_eclat.py` (mesh, FBX et icône).
+
+**La machine** (`BP_PunchingSangline`), par le canal réseau du jeu pour les objets posés dans les niveaux (`OptimizedStateComponent`, le même que les tourelles et les terminaux de véhicules), donc valable aussi dans un sous-niveau QLevel de tour :
+1. Le client détecte toujours seul que son joueur est devant (minuterie 0,25 s, point dans la boîte `ZoneJoueur`) et frappe toutes les 2,4 s. Au lieu de tirer la force lui-même, il envoie `PS_Coup` au serveur (`SendOptimizedEventInteraction`).
+2. Le serveur (`PS_SV_DemandeCoup`) vérifie que le pion du demandeur est dans la zone (boîte agrandie de 30 % pour l'écart réseau) et qu'au moins 2 s séparent deux coups crédités du même joueur (`PS_DerniersCoups`). Sinon la demande est ignorée.
+3. Il tire le coup : K.O. 3 % (palier 20), sinon palier 0 à 18. Gain = 30 sur K.O., sinon 1 à 6 selon le palier. Il crédite par `QINV_GrantRewardItem` (le surplus tombe au sol si le sac est plein), envoie la notification d'objet (`SendToPlayerItemRewardFeedback`), puis diffuse `PSR_<PlayerId>_<palier>` à tous les clients.
+4. Chaque client (`PS_CL_ResultatServeur`) ne garde que le résultat de son propre joueur et anime l'aiguille avec la puissance 0,7 + 0,035 x palier : même course qu'avant, K.O. au palier 20 seulement. Les autres joueurs ne déclenchent toujours rien chez toi.
+5. Les abonnements sont posés au `BeginPlay`, avant le test « serveur dédié » existant, donc sur les trois rôles. Le reste du `BeginPlay` (physique, minuterie de zone) est inchangé.
+6. **Émote de coup de poing (2026-12-12)** : à chaque frappe, `PS_FrappeAuto` fait jouer au pion local une émote du jeu par `BPI_Set_EmoteByRef` (le chemin des émotes : jouée tout de suite chez soi, `SV_EmoteId` puis `MC_EmoteId` pour les autres joueurs). Alternance jab gauche / cross droit (`PS_PoingDroit`). L'envoi de `PS_Coup` est retardé jusqu'à l'impact du poing (0,39 s gauche, 0,46 s droite) puis annulé si la minuterie de frappe a été coupée entre-temps (joueur sorti de la zone). Si le pion n'est pas un personnage (`Cast To ALS_Character_BPI` raté), l'envoi part comme avant.
+   - Émotes `EM_Noel26_Punch_Gauche` / `_Droite` (`/Game/Items/Noel/PunchingSangline/Emote/`) : copies de `EM_Knuckle_Knife_Attack1`, cachées de la roue (`HiddenEmote`), haut du corps, interdites en vol et à la nage, IDs `Noel26PunchGauche` / `Noel26PunchDroite`, vitesses 1,2 et 1,5. Inscrites dans `DA_AllRef.Emotes` (20 vers 22, les 20 anciennes intactes).
+   - Montages `AM_Noel26_Punch_Gauche` / `_Droite` : `NinjaLeftJab` et `NinjaRightCross` (pack CloseCombat, en place), slot `Emote`, **sans aucune notify**. Le montage de mêlée existant `AM_Punch_Repaired` porte la notify de dégâts `AN_MeleeAttackEvent` : il n'est volontairement pas utilisé, l'émote ne frappe personne.
+
+Rythme obtenu : 4,3 Éclats par coup en moyenne, environ 107 par minute, 6 450 par heure.
+
+**Vérifié** : compilation sans erreur ; câblage relu nœud par nœud ; PIE solo dans `L_Dev_Claude` : composant d'état enregistré auprès du gestionnaire, aiguille qui bouge alors que le client ne tire plus rien lui-même, aucune erreur runtime nouvelle.
+**Pas vérifié** : la quantité d'Éclats dans le sac (pas lisible par le pont), PIE à deux joueurs (serveur d'écoute + client), serveur dédié, build packagée.
+**Reste** :
+- traduction française du nom (« Éclat de Noël ») à la prochaine collecte de localisation ;
+- cuisson : `IS_Noel26_Eclat` n'est référencé que par un pointeur souple, comme les autres scripts d'objets qui passent par la graine EasyCook. Relancer `EasyCook.Scan` puis `SaveSeed` avant le cook, sinon l'objet n'aura pas d'acteur en build ;
+- `+N` sur l'écran du compteur (optionnel).
+
+## 8. La boutique des Éclats (construite le 2026-12-11, achat validé en jeu par Benjamin)
+
+Copie de la machine à disques (`BP_Shop_MatterTank`), **les originaux ne sont pas touchés** (empreintes md5 vérifiées avant/après). Tout est dans `/Game/Items/Noel/Boutique/` :
+
+| Asset | Rôle |
+|---|---|
+| `BP_Noel26_Boutique` | copie de `BP_Shop` + l'habillage MatterTank, couleurs de Noël (`MI_PS_Rouge/Creme/Laiton` de la machine punching-ball) |
+| `PUW_Noel26_Boutique` | enfant de `PUW_Shop` : même écran, achat en Éclats |
+| `MDR_Noel26_Eclats` | taux fixe 0,1 : un prix affiché = prix en crédits ÷ 10 (arrondi au-dessus) |
+| `MI_Noel26_Boutique_Affiche` + `T_Noel26_Boutique_Affiche` | affiche de Noël bilingue, même mise en page que l'affiche Recycling |
+
+**Articles (19)** : les 3 vrais objets de Noël (bonnet, casque de garde, plastron A19) et les objets de base des cadeaux (moustache, 5 sacs, Rubis Cube, statue d'or, munitions de grenade, 7 armes Nash V2). Les « cadeaux de Noël » du jeu sont des paquets qui emballent ces objets de base.
+
+**Le circuit d'un achat** :
+1. Le joueur clique un article. L'écran (surcharge de `ShopItemSelected`) compte ses Éclats dans son sac. S'il en manque : son d'erreur + sous-titre « Not enough Christmas Shards. ». Sinon il envoie `NB_<index>` au serveur par l'`OptimizedStateComponent` de la machine.
+2. Le serveur (`Noel26_SV_Achat`) vérifie : le joueur est dans le volume `Box` (×1,2), l'index existe, il recalcule le prix et recompte les Éclats.
+3. Il retire les Éclats pile par pile (`QINV_ConsumeBagItems`, atomique), puis donne l'objet (`QINV_GrantRewardItem`, posé au sol si le sac est plein) et envoie la notification d'objet.
+4. L'achat en crédits du jeu est fermé pour cette machine : `ShopContainsItemSelling` rend toujours faux, donc le C++ refuse tout achat en crédits. Rien ne se revend (tag d'achat `Noel26_AucunRachat`, onglet Vente masqué).
+
+**Affichage** : le solde et les prix sont réécrits en « N Shards » (`Noel26_MajLibelles`) à l'ouverture, à chaque mise à jour du sac, des crédits et des taux.
+
+**Vérifié** : les 3 Blueprints compilent sans erreur ; PIE lancé sans erreur liée à la boutique ; originaux identiques (md5).
+**Pas vérifié** : deux joueurs, serveur dédié, build packagée.
+**Reste** : traduction française de `Shards`, `Shard Exchange` et du message (`QItem.Noel26`), couverture cook EasyCook, choix des modules à vendre (§6).
+
+**Écran de veille (2026-12-11)** : quand l'écran 3D est éteint, un écran noir au logo QANGA remplace le capot rouge visible dans le creux d'écran.
+- Composant `Ecran_Veille` (plan moteur, `MI_Ecran_Veille`, sans collision ni overlap, sans ombre), posé 1,5 cm derrière le plan de l'UI, à la taille exacte du creux de `SM_Storage_1` (63,4 x 37,5 cm, mesurée sur les sommets du mesh).
+- `Enable3dUi` le masque juste après l'affichage du widget, `Disabled3dUi` le réaffiche juste après son masquage : les deux ne sont jamais visibles ensemble. Événements locaux : un autre joueur qui utilise la machine ne change rien chez soi.
+- Assets partagés pour la suite : `/Game/Resources/Pubs/_screen/T_Ecran_Veille` (2048 x 1024, logo QANGA 2025) et `MI_Ecran_Veille` (copie de `MI_Tuto_08`, même matériau d'écran LCD que les affiches).
+- Validé en jeu par Benjamin sur la boutique, après repositionnement à la main du plan (il fait de même dans chaque machine).
+- Posé ensuite sur les 6 machines d'origine (accord de Benjamin), même câblage : `BP_Shop`, `BP_ContractsMachine`, `BP_Intranet_Terminal` (masqué après le `SetVisibility` du widget) ; `BP_Storage`, `BP_TutoMachine`, `FollowerSpawner` (masqué après le `Set Widget`, ces trois-là laissant le composant widget visible). Les enfants en héritent ; `BP_Shop_MatterTank`, `BP_Module_Machine` et `BP_Reseller_Machine` déplacent leur widget, donc leur écran est à recaler par le composant hérité. Copies des 6 originaux avant écriture : scratchpad de session `bak_veille_orig`.
+- Non couvert : `BP_TerminalVehicleSpawner` (autre mécanisme d'écran, `SetTerminalOpenState`).
+
+## 9. La cage du dompteur (construite le 2026-12-12, pas encore testée en jeu)
+
+`BP_Noel26_CageDompteur` (`/Game/Items/Noel/CageDompteur/`), posé dans `L_Dev_Claude` (acteur `QNOEL26_CD_CageDompteur`). Wagon de cirque avec une Sangline Sand Digger en bonnet dans la cage, une grille, une jauge à aiguille et un podium devant. Réservée aux joueurs de **niveau 20 et plus** (`CD_NiveauMin`).
+
+**Le circuit** (même canal réseau que la punching-ball, `OptimizedStateComponent`) :
+1. Le client détecte seul que son joueur est sur le podium (minuterie 0,25 s, point dans la boîte `ZoneJoueur`). Tant qu'il y reste, le Sand Digger charge toutes les 3 s (`CD_Charge`) : animation `Attack_01`, il avance de 15 cm en pivotant vers le joueur, son `MS_SandDigger_Attaque`.
+2. À l'impact (0,62 s), la grille tremble (`CD_Secousse`, son `MetalClang_002`), et le pion local joue l'émote de garde `EM_Noel26_Garde` (copie de l'émote de coup de poing, montage `AM_Noel26_Garde` tiré de `NinjaBlockHit`, cachée de la roue, interdite en vol et à la nage, inscrite dans `DA_AllRef.Emotes`, 22 vers 23). Le client envoie alors `CD_Coup` au serveur.
+3. Le serveur (`CD_SV_Demande`) vérifie que le pion est dans la zone agrandie de 30 %, qu'au moins 2,5 s séparent deux charges payées du même joueur (`CD_DernieresCharges`) et que son niveau atteint `CD_NiveauMin`. Le niveau se lit sur le **PlayerState** (`Lib_Level.GetLevelByActor`, comme `VehicleBase` et le succès `REACH_LVL_20`) : le pion n'a pas la stat du joueur. Sinon rien n'est payé.
+4. Il tire le palier : **dompté** 3 % (palier 20, 75 Éclats), sinon palier 0 à 18, gain 5 à 19 Éclats. Crédit par `QINV_GrantRewardItem`, notification d'objet, puis diffusion `CDR_<PlayerId>_<palier>`.
+5. Chaque client (`CD_CL_Resultat`) ne garde que son propre résultat : l'aiguille monte au palier puis redescend. Sur « dompté », le Sand Digger encaisse (animation `Hit`, son `SFX_Noel_GiftOpen`). Les autres joueurs ne déclenchent rien chez toi.
+6. **Niveau insuffisant (2026-12-12)** : avant de lancer les charges, le client lit son propre niveau (même lecture, sur son PlayerState, comme le véhicule avant de laisser conduire). Sous `CD_NiveauMin`, le Sand Digger ne charge pas et un sous-titre de 4 s s'affiche (`Lib_Subtitle.SetSubtitleMessage`, le canal du message « Required level to drive » des véhicules) : `CD_TexteNiveau` suivi du niveau, une fois par montée sur le podium (`CD_AvisNiveau`, remis à faux quand le joueur descend). Texte traduisible : espace `Noel26.Cage`, clé `LevelRequired`, anglais « Required level to tame the Sangline: ».
+7. Le serveur dédié coupe le Tick de l'acteur ; l'animation (aiguille, grille, élan) ne tourne que chez les clients, et le Tick ne calcule rien quand tout est au repos.
+8. Le bonnet est accroché à l'os `head` du Sand Digger au `BeginPlay` (le socket d'un composant ne se règle pas par script dans le Blueprint).
+
+Rythme proposé : 14 Éclats par charge en moyenne, environ 280 par minute, **16 700 par heure, soit 2,6 fois la punching-ball**. Gains à valider par Benjamin.
+
+**Vérifié** : collisions (3 enveloppes convexes) ; 16 matériaux en copie des instances du jeu ; durée du montage après rechargement (0,3 s) ; compilation sans erreur après rechargement du paquet ; paramètre `PC_Requesting` câblé (3 liens) ; pose à la place exacte des acteurs de test, carte sauvée.
+**Pas vérifié** : tout le comportement en jeu (charge, garde, paiement, aiguille, bonnet sur la tête), deux joueurs, serveur dédié, build packagée.
+**Reste** : un vrai matériau de sable (le sable utilise `MI_CD_Creme`) ; l'écran du pupitre (`MI_CD_NoirLaque`) ; la traduction française du sous-titre (« Niveau requis pour dompter la Sangline : ») à la prochaine collecte de localisation ; la graine EasyCook avant le cook.
