@@ -15,7 +15,7 @@
 - Un **récepteur** = le composant **`UQRadioComponent`**, posé sur un hôte. Il est déjà sur **3 hôtes** :
   - **`VehicleBase`** → tous les véhicules (radio **conditionnée au moteur**),
   - **`IS_PortableRadio`** (l'item radio) → **toujours allumée**, 3D,
-  - **`QTrain_BaseActor`** → tous les trains → **toujours allumée**, 3D.
+  - **`QTrain_BaseActor`** → tous les trains et trams → **toujours allumée** : **2D à bord** (assis ou debout), 3D de l'extérieur.
 - **Rien n'est répliqué « à la main ».** La radio **déduit** tout de signaux déjà connus :
   - **moteur allumé ?** → lu sur le `VehicleComponent` de l'hôte (`GetVehicleState`). Pas de `VehicleComponent` (item, train) ⇒ **toujours alimentée**.
   - **qui conduit ?** → contrôle local du pawn (conducteur = 2D).
@@ -31,7 +31,8 @@
 | **Véhicule** (extérieur, moteur tournant) | moteur allumé | **3D** atténué depuis le véhicule |
 | **Véhicule** (moteur **OFF** / vide) | — | **silence** |
 | **Item radio** (posé au sol) | toujours | **3D** depuis l'objet |
-| **Train** | toujours | **3D** depuis le train |
+| **Train / tram** (tu es à bord, assis ou debout) | toujours | **2D**, la musique du jeu s'efface comme en voiture |
+| **Train / tram** (vu de l'extérieur) | toujours | **3D** depuis le train |
 | *(tous)* on (re)vient à portée | — | reprend **là où la diffusion en est** (pas de redémarrage à 0) |
 
 ---
@@ -68,7 +69,7 @@ DA_QRadio_Stations (catalogue)            UQRadioComponent (sur l'hôte)
 1. **Gating** — la radio joue si `bRadioEnabled` **ET** le catalogue est chargé **ET** « alimenté » :
    - **Véhicule** : « alimenté » = **moteur allumé**. La vérité = `VehicleComponent.VehicleState` (touche **R** Engine On/Off). Le composant le lit tout seul (aucun câblage BP).
    - **Item / Train** (pas de `VehicleComponent`) : **toujours alimenté**.
-2. **2D vs 3D** — si **ton** client contrôle un pawn (tu es au volant) → **2D**. Sinon (extérieur, item, train, autre joueur) → **3D** spatialisé depuis l'hôte. Le passage 2D↔3D **ne coupe pas** le son (on ne réajuste que l'atténuation, en direct).
+2. **2D vs 3D** — si **ton** client contrôle un pawn (tu es au volant) → **2D**. Hôte sans pawn (train, tram) : **2D** si **ton** pawn y est attaché (siège QTrain, ou debout sur le plancher via QPlatform), mesuré sur le timer de réception existant. Sinon (extérieur, item, autre joueur) → **3D** spatialisé depuis l'hôte. Le passage 2D↔3D **ne coupe pas** le son (on ne réajuste que l'atténuation, en direct).
 3. **Position « live »** — chaque récepteur calcule la position courante dans la diffusion depuis une **horloge temps réel commune** (`UtcNow` depuis 2020) et les **durées** (`TrackMeta`). Conséquence : toute radio (pré-placée, lâchée, respawnée) calcule **la même position** ; un récepteur qui (re)démarre **reprend au bon endroit**. *(Synchro parfaite sur une même machine ; entre machines, à la dérive d'horloge près — choix assumé.)*
 4. **Réception / friture** — la qualité (0..1) vient des **emitters** de la station selon ta distance (voir §7). Pas d'emitter = **réception parfaite partout**. Le `SignalQuality` est envoyé au MetaSound, qui **fond la musique** et **monte la friture** quand le signal faiblit (voir §6).
 5. **Coût** — évaluation **toutes les 0,5 s** (réglable), **jamais par frame**. **Aucun audio** sur un serveur dédié.
@@ -199,7 +200,7 @@ Le **même** `UQRadioComponent` est posé sur 3 familles d'hôtes. Il est **agno
 |---|---|---|---|
 | **Véhicules** | `/Game/Systems/Vehicle/VehicleBase` (hérité par tous : voitures via `HovercraftBase`, motos, vaisseaux…) | **moteur** (`VehicleComponent.GetVehicleState`) | 2D conducteur / 3D sinon |
 | **Item radio** | `/Game/Items/.../IS_PortableRadio` | **toujours ON** (pas de moteur) | 3D depuis l'objet. Ramassé = détruit → silence ; reposé → rejoint le direct. |
-| **Trains** | `QTrain_BaseActor` (hérité par `QTrain_Warp`, `QTrain_Earth`…) | **toujours ON** | 3D depuis le train. |
+| **Trains** | `QTrain_BaseActor` (hérité par `QTrain_Warp`, `QTrain_Earth`, `QTrain_Capital`…) | **toujours ON** | 2D pour le joueur local à bord (son pawn est attaché au train), 3D sinon. Chaque client ne teste que **son** pawn. |
 
 **Réglages par hôte** (sur le composant `RadioComponent`) :
 
@@ -272,6 +273,7 @@ Vérifie dans l'ordre (avec `qradio.Debug 1`) :
 6. **`Mode=3D` au volant** → ce client ne « contrôle » pas le véhicule (passager / possession non transférée). Normal pour un passager (voir §11).
 7. **Trop fort / pas affecté par le slider Musique** → vérifie sur le MetaSound : `Sound Class = QSClass_Music` et `Volume ≈ 0.15` (un rebuild de graphe peut les réinitialiser !).
 8. **Aucune ligne `QRadio[...]`** → le composant n'est pas sur l'hôte (ou pas en contexte audio : pas de rendu sur serveur dédié).
+9. **Ligne `playing` présente mais rien à l'oreille** → regarde l'`AudioComponent` de l'hôte (`GetPlayState`). S'il est `Stopped`, quelque chose l'a ré-enregistré : `ItemScriptBase.UpdateMobility` passe en `Static` tous les enfants de la racine d'un item posé, et un ré-enregistrement arrêtait le son (cas réel 2026-12-12, radio portable muette). Corrigé côté C++ : l'`AudioComponent` de QRadio a `bStopWhenOwnerDestroyed = false`, et c'est `EndPlay` qui l'arrête et le détruit explicitement. Ne remets pas ce drapeau à `true`.
 
 ---
 

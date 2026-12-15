@@ -105,7 +105,7 @@ Les Cocos de Collec (validés en jeu par Benjamin le 2026-12-12) : **1 000 Écla
 
 ## 6. Ce qui reste à décider
 
-1. Le calendrier : chaque case coûte la valeur de son cadeau en Éclats (grille ci-dessus), ou un prix fixe par case ?
+1. ~~Le calendrier : prix par cadeau ou prix fixe ?~~ Tranché le 2026-12-12 : prix fixe, 250 Éclats par case, 1 000 pour la case 24 (section 10).
 2. Quels modules entrent dans les cadeaux.
 
 ## 7. Ce qui est construit (2026-12-11)
@@ -187,3 +187,58 @@ Rythme proposé : 14 Éclats par charge en moyenne, environ 280 par minute, **16
 **Vérifié** : collisions (3 enveloppes convexes) ; 16 matériaux en copie des instances du jeu ; durée du montage après rechargement (0,3 s) ; compilation sans erreur après rechargement du paquet ; paramètre `PC_Requesting` câblé (3 liens) ; pose à la place exacte des acteurs de test, carte sauvée.
 **Pas vérifié** : tout le comportement en jeu (charge, garde, paiement, aiguille, bonnet sur la tête), deux joueurs, serveur dédié, build packagée.
 **Reste** : un vrai matériau de sable (le sable utilise `MI_CD_Creme`) ; l'écran du pupitre (`MI_CD_NoirLaque`) ; la traduction française du sous-titre (« Niveau requis pour dompter la Sangline : ») à la prochaine collecte de localisation ; la graine EasyCook avant le cook.
+
+## 10. Le calendrier de l'Avent (construit les 12 et 13/12/2026, pas encore testé en jeu)
+
+`BP_Noel26_Calendrier` (`/Game/Items/Noel/Calendrier/`) : une armoire de foire « ADVENT LOCKERS, Halden Amusement Co. » à 24 casiers en laiton (la case 24 est une double porte « Christmas Eve »). Modèle `G:\QangaSync\Props\Noel26_Calendrier\`. Tag `QL_ExcludeMerge`.
+
+**Les règles** (validées par Benjamin le 2026-12-12) :
+- 250 Éclats par case, 1 000 pour la case 24 (`CAL_Prix`).
+- **La case du jour est offerte** (Benjamin, 2026-12-12) : la case N est gratuite le N décembre, de 05:00 UTC au lendemain 05:00 UTC. Passé ce créneau, la rattraper coûte son prix. Construit le 2026-12-13 : la fonction pure `CAL_PrixDuJour(Numero)` rend 0 pendant le créneau, sinon `CAL_Prix[N-1]`. Le client s'en sert pour son refus anticipé. Le serveur la lit une seule fois par demande et la garde dans `CAL_PrixServeur` : la comparaison, le débit et le remboursement utilisent donc la même valeur, même si la demande tombe pile à 05:00. À prix nul, `CAL_PrendreEclats` rend Ok sans rien consommer et le remboursement est sauté (la quête est quand même abandonnée). Le message « pas assez » garde le prix de rattrapage.
+- La case N s'ouvre le N décembre à 05:00 UTC (`CAL_Annee`, `CAL_HeureUTC`). Le calendrier ferme le 6 janvier 2027 à 23:59 UTC.
+- Une case par joueur, une seule fois. La trace est une quête DQS terminée : `Q_NOEL26_D01` à `D24` (persistance DQS, rien de neuf à sauvegarder).
+
+**La grille des cadeaux** (`CAL_Cadeaux`, `CAL_Quantites`, `CAL_Bonus`) :
+
+| Case | Cadeau |
+|---|---|
+| 1 | Bonnet de Noël |
+| 2 | 64 balles 9x19 mm |
+| 3, 7, 11, 14, 17, 20 | 1 sachet Coco's |
+| 4 | Moustache |
+| 5 | Sac à dos City |
+| 6 | 120 balles de fusil |
+| 8 | Coffre A19 de Noël |
+| 9 | Module Surcouche de bouclier |
+| 10 | Rubis Cube |
+| 12 | Module Nid de guêpes |
+| 13 | Sac à dos Camo |
+| 15 | Module Second souffle |
+| 16 | 40 balles de sniper |
+| 18 | Casque de garde de Noël |
+| 19 | Module Vérins de saut |
+| 21 | Sac à dos militaire |
+| 22 | Module Drone médical |
+| 23 | 2 sachets Coco's |
+| 24 | Statue en or + 3 sachets Coco's |
+
+Grille validée par Benjamin le 2026-12-12 : les 5 armes NashV2, déjà vendues au comptoir des Éclats, sont remplacées par 5 modules. Chacun a un lecteur de stat hors affichage dans le code, aucun n'est marqué non sorti (`UnreleasedModuleTags` vide), tous sont inscrits dans `DA_AllRef` et rangés dans `/Game/Items/QModuleCyborg` (toujours cuit). Écrite dans `CAL_Cadeaux` le 2026-12-13 (quantité 1, relue sur le Blueprint). Tous les cadeaux sont inscrits dans `DA_AllRef` (vérifié). Aucun objet neuf.
+
+**Le circuit** (même canal réseau que la punching-ball et la cage, `OptimizedStateComponent`) :
+1. Le client détecte seul que son joueur est devant le meuble (minuterie 0,25 s, point dans la boîte `ZoneJoueur`). À l'arrivée, il demande l'état de ses cases (`CAL_Etat`) et affiche le sous-titre d'accueil (ou « fermé » après le 6 janvier).
+2. Clic sur une porte (`Interactive_StaticMesh`, `Id` = numéro) : le client refuse lui-même si c'est trop tôt, déjà ouvert ou s'il manque des Éclats (sous-titre de 4 s), sinon il envoie `CAL_O_<N>`.
+3. Le serveur (`CAL_SV_Demande`) revérifie tout : numéro 1 à 24, 0,5 s entre deux demandes du même joueur, zone agrandie de 30 %, date, case pas déjà ouverte, Éclats suffisants. Il attribue la quête, consomme les Éclats, termine la quête, puis donne le cadeau (`QINV_GrantRewardItem` + notification d'objet). Si la quête ne se termine pas, il rend les Éclats et abandonne la quête.
+4. Il diffuse `CALO_<PlayerId>_<N>` ; seul le client concerné ouvre la porte (0,4 s) et montre le cadeau dans la niche pendant 3 s. Les autres joueurs ne déclenchent rien chez toi. L'état des portes ouvertes est propre à chaque joueur.
+5. Le serveur dédié ne fait que le serveur : aucune minuterie, aucune porte, aucun Tick.
+
+**Textes** : espace `Noel26.Calendrier` (Welcome, NotYet, AlreadyOpened, NotEnough, Closed ; Welcome réécrit le 2026-12-13 : « le casier du jour est offert, un casier manqué coûte {P} Éclats de Noël (le 24 : {Q}) », traduit en FR et ES et compilé le 2026-12-14) et string tables `ST_Quest_Q_NOEL26_Dnn` ; traduits en français et en espagnol le 2026-12-12, puis le 2026-12-14 dans les 8 autres langues (de, it, pt, pt-BR, ru, ja, zh, hi), avec la monnaie (nom, description, « pas assez »), le comptoir et le sous-titre de la cage : 59 textes par langue, compilés. Les sachets Coco's restent en anglais (textes de Collec).
+
+**Le meuble** : 31 maillages Nanite dans `/Game/Items/Noel/Calendrier/` (corps, 24 portes, cadeau, 5 décors), réimportés en v2 le 2026-12-13 par la session du meuble (mêmes noms, mêmes charnières). Collisions : 6 enveloppes sur le corps, une par porte. 16 matériaux `MI_CAL_*` en copie des instances de la cage. Chaque porte pivote sur sa charnière (`Charniere_nn`), ouverture à 100° de Yaw vers l'extérieur. Façade côté +Y local : la zone joueur est devant.
+
+**Vérifié** (2026-12-12) : 24 quêtes exportées dans `RuntimeQuests.bin` (52 quêtes, Q001, Q006, Q028 toujours présentes) ; Blueprint compilé, 0 erreur critique ; 24 portes avec leur maillage et leur numéro ; les 19 cadeaux inscrits dans `DA_AllRef` ; textes FR et ES présents dans les `Game.locres` compilés.
+**Vérifié** (2026-12-13) : quêtes réexportées depuis leurs fichiers sources (52 quêtes ; les 24 `ST_Quest_Q_NOEL26_Dnn` sont liées dans le `.bin`, plus aucun « Advent calendar: day N » en dur, Q001 à Q028 toujours là, aucun identifiant perdu) ; grille aux 5 modules et case du jour offerte dans le Blueprint, relecture des liens, 0 erreur critique.
+**Pas vérifié** : tout le comportement en jeu (Benjamin le teste lui-même), le sens d'ouverture des portes à l'écran, la case du jour offerte en jeu, deux joueurs, la reconnexion, le serveur dédié, la build packagée.
+**Reste** :
+1. Relancer Optimise sur `L_Relay_Planetary_Christmas` (Benjamin) et regarder l'emplacement en jeu. Le calendrier y est posé depuis le 2026-12-14 en (-690, 1100, -438.04), yaw -90.2 comme la cage, dos au même mur (x -720), à 2 m au sud de la cage, façade vers +X. Il n'y a que lui de plus dans la carte (201 puis 202 acteurs) et il hérite du tag `QL_ExcludeMerge`. Je n'ai pas pu vérifier les murs et le sol du niveau bas : aucune des deux cartes de la tour lues ne les contient.
+2. Valider par un cook complet que les 24 `ST_Quest_Q_NOEL26_Dnn` sont bien cuites : le 2026-12-14, `/Game/Systems/QuestSystem/StringTables` (les 52 tables de quêtes, atteintes seulement par `RuntimeQuests.bin`) a été ajouté à `DirectoriesToAlwaysCook` dans `DefaultGame.ini`, sur décision de Benjamin, après le plantage du rescan EasyCook (signalé à RzZz).
+3. `L_Dev_Claude` fait planter la carte graphique (Lumen, ombres hors écran) : signalé à RzZz le 2026-12-12, aucun réglage de rendu touché.

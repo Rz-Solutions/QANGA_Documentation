@@ -128,18 +128,14 @@ Deux bugs trouvés et corrigés pendant ce test (C++ recompilé, éditeur seulem
 
 ## 9. Ce qui reste
 
-- **Cuisson** : rien n'est inscrit.
-  - Les IDA sont tenus par `DA_AllRef`.
-  - Mais les `IS_` (pointeurs souples) et le catalogue (pointeur souple du réglage C++) sont invisibles au cooker.
-  - À faire avant une build : graine EasyCook (`EasyCook.Scan` puis `SaveSeed`), ou `DirectoriesToAlwaysCook` pour `/Game/Items/Noel/Cocos` et `/Game/Items/Noel/CocoMachine` (`.ini`, avec accord).
+- **Cuisson** : couverte par la graine EasyCook sauvée le 12/12 à 20:52 (300 références `IS_Coco*`, dossiers `Cocos` et `CocoMachine`, mesure de la session Noël du 14/12). Benjamin a vu les Cocos dans la mise à jour testée sur Steam. La graine reste valable tant qu'elle n'est pas régénérée sans ces dossiers : à revérifier après toute régénération.
 - **Pose dans le vrai monde** : 2 machines sont posées dans le relais de Noël. Elles étaient devenues des meshes statiques dans `L_Relay_Planetary_Christmas_LOptimised` faute du tag `QL_ExcludeMerge` (voir §6) : l'Optimise de ce niveau doit être relancé, puis la machine testée en jeu à cet endroit.
-- **Traduction** :
-  - textes de l'écran en anglais, espace `QCollec` : `Title`, `FreeReady`, `FreeIn`, `FreeEvery`, `Price`, `NotEnough`, `TooFar`, `Turning`, `GotPack`, `GotNamed`, `Failure`, `CurrencyShards` ;
-  - le texte « Open » du bouton ;
-  - FR et ES à la prochaine collecte.
-- **Finitions** :
-  - `CrankClickSound` vide : pas de cliquet ;
-  - le bouton Open utilise l'icône provisoire `T_QUI_Continue` ;
+- **Traduction** (état au 14/12) :
+  - traduits dans les 10 langues et compilés dans les `.locres` (compilation de 01:18) : les 168 noms de Cocos, les 6 descriptions de finition, le nom et la description du sachet (espace `Noel26`) et le bouton « Open » (`QCollec`/`OpenCocoPack`). Sauvegardes d'avant écriture : `Saved/Claude/patch_QCollec/loc_avant_open_20261214/` et `loc_avant_cocos_20261214/` ;
+  - **restent en anglais** : les 12 textes de l'écran (`LOCTEXT` C++, espace `QCollec` : `Title`, `FreeReady`, `FreeIn`, `FreeEvery`, `Price`, `NotEnough`, `TooFar`, `Turning`, `GotPack`, `GotNamed`, `Failure`, `CurrencyShards`). `Plugins/QCollec/Source/QCollec/` ne figure pas dans les chemins de collecte (`Config/DefaultEditor.ini` ligne 22 et `Config/Localization/Game_Gather.ini`), donc la collecte ne les voit pas. Le 14/12, Benjamin a refusé d'ajouter ce chemin aux 2 `.ini` ;
+  - monnaie : le catalogue garde le texte C++ « Shards », non traduit. Il suffirait de pointer `DA_Noel26_CocoCatalogue.CurrencyName` sur `Noel26`/`Boutique_Unite` (« Shards », déjà traduit, celui de la boutique). Pas fait : le script d'éditeur a été refusé le 14/12.
+- **Finitions** (pas faites le 14/12 : scripts d'éditeur refusés, éditeur fermé sur demande de Benjamin) :
+  - `CrankClickSound` vide : pas de cliquet. Candidats à écouter : `Scifi_Interface_ButtonA_Click_1_1_Wav` (SF_Meca/UI), `QBuilder_Sound_SwitchShort`, `S_ContractCharge_Lock` ; `Scifi_Mechanism_Clonk_Small_Wav` est déjà le son du lot ;
+  - icône du bouton Open : la nouvelle icône est forgée mais **pas importée**. Source : `Tools/IconBuild/QModule/noel_icons.py`, rendu `Tools/IconBuild/QModule/out/T_QUI_OpenCocoPack.png` (sachet déchiré en dents de scie, languette arrachée, Coco dedans ; mesure 31 px, couverture 36 %, dans la cible). À importer dans `/Game/Items/Noel/CocoMachine/` avec les réglages d'icône (TC_EDITOR_ICON, groupe UI, sRGB, mips SIMPLE_AVERAGE), puis à poser sur `W_Button_OpenCocoPack.IconBrush` à la place de `T_QUI_Continue` ;
   - 6 instances `MI_CM_Capsule_<n>_Clair` non utilisées (orphelines, laissées en place).
 - **RzZz** : `Plugins/QCollec/Source` lui arrive par Syncthing, non compilé. Il doit recompiler `QangaEditor` avant d'ouvrir un asset qui utilise QCollec. Copie de référence : `Saved/Claude/patch_QCollec/Plugins` (locale).
-- `NOEL_2026_ECONOMIE_ECLATS.md` §3 dit encore « les cocos n'ont pas encore de prix (proposition 200 Éclats l'un) ». Le prix réel est 1 000 Éclats le sachet, Coco tiré au hasard.
