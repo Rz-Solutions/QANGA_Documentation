@@ -31,13 +31,13 @@ Rédigé le 2026-12-11. La monnaie de l'event s'appelle les **Éclats**. Prix r�
 | Rubis Cube Noël | 120 | 12 | 6 s |
 | Statue d'or Noël | 6 000 | 600 | 5 min |
 | Munitions grenade Noël (x7) | 750 | 75 | 40 s |
-| NashV2 Pistolet Noël | 500 | 50 | 27 s |
-| NashV2 SMG Noël | 1 000 | 100 | 54 s |
-| NashV2 Fusil à pompe Noël | 1 500 | 150 | 1 min |
-| NashV2 Fusil d'assaut Noël | 2 500 | 250 | 2 min |
-| NashV2 Lance-grenades Noël | 7 500 | 750 | 7 min |
-| NashV2 Lance-roquettes Noël | 9 000 | 900 | 8 min |
-| NashV2 Sniper Noël | 10 000 | 1 000 | 9 min |
+| NashV2 Pistolet Noël | 1 000 | 100 | 27 s |
+| NashV2 SMG Noël | 2 000 | 200 | 54 s |
+| NashV2 Fusil à pompe Noël | 3 000 | 300 | 1 min |
+| NashV2 Fusil d'assaut Noël | 5 000 | 500 | 2 min |
+| NashV2 Lance-grenades Noël | 15 000 | 1 500 | 7 min |
+| NashV2 Lance-roquettes Noël | 18 000 | 1 800 | 8 min |
+| NashV2 Sniper Noël | 20 000 | 2 000 | 9 min |
 
 Les Cocos de Collec (validés en jeu par Benjamin le 2026-12-12) : **1 000 Éclats le sachet scellé**, plus 1 sachet gratuit toutes les 30 min. Le Coco est tiré à l'ouverture, parmi 168 (28 formes x 6 finitions). Détail : `Documentation/QCOLLEC_MACHINE_COCOS.md`.
 
@@ -98,7 +98,7 @@ Les Cocos de Collec (validés en jeu par Benjamin le 2026-12-12) : **1 000 Écla
 
 ## 5. Ce que ça donne pour un joueur
 
-- 10 minutes devant la machine : environ 1 100 Éclats, soit un sniper NashV2 Noël ou un sac camouflage.
+- 10 minutes devant la machine : environ 1 100 Éclats, soit un sac camouflage (le sniper NashV2 Noël vaut 2 000 depuis le 18/12).
 - 1 heure : environ 6 700 Éclats, soit la quasi-totalité des cosmétiques et des armes de Noël.
 - Un module moyen (150 000 crédits, 15 000 Éclats) : un peu plus de 2 h. Un module haut de gamme (600 000 crédits) : 9 h, à étaler sur l'event.
 - La machine tape toute seule quand on reste devant : un joueur qui laisse tourner la nuit (8 h) gagne environ 54 000 Éclats, presque un module haut de gamme. C'est le levier à régler avec le taux de change.
@@ -146,7 +146,14 @@ Copie de la machine à disques (`BP_Shop_MatterTank`), **les originaux ne sont p
 | `MDR_Noel26_Eclats` | taux fixe 0,1 : un prix affiché = prix en crédits ÷ 10 (arrondi au-dessus) |
 | `MI_Noel26_Boutique_Affiche` + `T_Noel26_Boutique_Affiche` | affiche de Noël bilingue, même mise en page que l'affiche Recycling |
 
-**Articles (19)** : les 3 vrais objets de Noël (bonnet, casque de garde, plastron A19) et les objets de base des cadeaux (moustache, 5 sacs, Rubis Cube, statue d'or, munitions de grenade, 7 armes Nash V2). Les « cadeaux de Noël » du jeu sont des paquets qui emballent ces objets de base.
+**Articles (20)** : les 3 vrais objets de Noël (bonnet, casque de garde, plastron A19) et les objets de base des cadeaux (moustache, 5 sacs, Rubis Cube, statue d'or, munitions de grenade, 7 armes Nash V2). Les « cadeaux de Noël » du jeu sont des paquets qui emballent ces objets de base.
+
+**Article 20 (ajouté le 2026-12-17) : la carte du Milan Édition Noël** (`IDA_MilanNoelCard`, achat `NB_19`), **35 000 Éclats** (100 000 à l'origine, baissé par Benjamin le 2026-12-18). Ajoutée à la fin de la liste : les 19 premiers articles gardent leur index. C'est le seul gros objectif des Éclats, environ 5 h au punching-ball ou 2 h à la cage. Son `GameShopPrice` vaut 350 000 parce que l'écran affiche ce prix divisé par 10 (`MDR_Noel26_Eclats`) : ce n'est pas un prix en crédits. Aucun marchand ne la vend en crédits, et le garage n'a pas de prix pour `Milan_Noel` (il ne s'obtient que par la carte).
+
+**Articles 21 à 24 et skins Nash (2026-12-18, validé par Benjamin)** : les 7 NashV2 de base (index 12 à 18) sont remplacées à la même place par leur version Christmas (`/Game/Items/Noel/NashV2Skin/*/IDA_*_SkinNoel`), au double du prix de l'arme d'origine : pistolet 100, SMG 200, fusil à pompe 300, fusil d'assaut 500, lance-grenades 1 500, lance-roquettes 1 800, sniper 2 000 Éclats. Ajoutés à la fin : mitrailleuse Christmas (`NB_20`, 800), bonnet d'elfe (`NB_21`, 45), bois de renne (`NB_22`, 45), barbe (`NB_23`, 140). Les index 0 à 19 (Milan compris) n'ont pas bougé. Backups : `Saved/Claude/Backups/Noel26_BoutiqueCalendrier_20261218_1910`. **Pas vérifié en jeu.**
+
+**Revente bloquée** : la carte porte le UseTag `NoResale`, comme les modules portent `QModule`. Ce tag est ajouté à la liste d'exclusion de rachat des parents `BP_Shop` (`ExcludeItemTagsBuying`) et `NPC_Shop` (`ExcludeShopBuyItemTags`), et de `BP_Noel26_Boutique`. Les 21 enfants l'héritent : une liste de type Set se sauve en différence avec le parent, ce qui a été vérifié sur disque. La carte du Milan normal n'est pas touchée. Script : `G:\QangaSync\Ships\Milan\export_qanga\milan_noel_boutique.py`, backups dans `Saved/Milan_avant_boutique_20261217`.
+**Pas vérifié en jeu** : achat de la carte à la boutique, prix affiché exact, refus de rachat chez un marchand, échange au terminal.
 
 **Le circuit d'un achat** :
 1. Le joueur clique un article. L'écran (surcharge de `ShopItemSelected`) compte ses Éclats dans son sac. S'il en manque : son d'erreur + sous-titre « Not enough Christmas Shards. ». Sinon il envoie `NB_<index>` au serveur par l'`OptimizedStateComponent` de la machine.
@@ -204,7 +211,8 @@ Rythme proposé : 14 Éclats par charge en moyenne, environ 280 par minute, **16
 |---|---|
 | 1 | Bonnet de Noël |
 | 2 | 64 balles 9x19 mm |
-| 3, 7, 11, 14, 17, 20 | 1 sachet Coco's |
+| 3, 7, 11, 14, 17 | 1 sachet Coco's |
+| 20 | Bonnet d'elfe (était 1 sachet Coco's jusqu'au 18/12) |
 | 4 | Moustache |
 | 5 | Sac à dos City |
 | 6 | 120 balles de fusil |
@@ -217,9 +225,9 @@ Rythme proposé : 14 Éclats par charge en moyenne, environ 280 par minute, **16
 | 16 | 40 balles de sniper |
 | 18 | Casque de garde de Noël |
 | 19 | Module Vérins de saut |
-| 21 | Sac à dos militaire |
+| 21 | Bois de renne (était le sac à dos militaire jusqu'au 18/12) |
 | 22 | Module Drone médical |
-| 23 | 2 sachets Coco's |
+| 23 | Barbe + 2 sachets Coco's en bonus (était 2 sachets jusqu'au 18/12) |
 | 24 | Statue en or + 3 sachets Coco's |
 
 Grille validée par Benjamin le 2026-12-12 : les 5 armes NashV2, déjà vendues au comptoir des Éclats, sont remplacées par 5 modules. Chacun a un lecteur de stat hors affichage dans le code, aucun n'est marqué non sorti (`UnreleasedModuleTags` vide), tous sont inscrits dans `DA_AllRef` et rangés dans `/Game/Items/QModuleCyborg` (toujours cuit). Écrite dans `CAL_Cadeaux` le 2026-12-13 (quantité 1, relue sur le Blueprint). Tous les cadeaux sont inscrits dans `DA_AllRef` (vérifié). Aucun objet neuf.
